@@ -1,0 +1,43 @@
+{
+ "chain": "acecook",
+ "product_id": "003465",
+ "name": "まるごと鮭の旨み 鮭醤味噌ラーメン",
+ "price_excl_tax": 298,
+ "price_label": null,
+ "launch_date": "2026-11-30",
+ "launch_month": null,
+ "net_amount": "92g（めん 70g）",
+ "net_label": null,
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4901071411206",
+ "nutrition": {
+  "kcal": 386.0,
+  "protein_g": 9.1,
+  "fat_g": 13.6,
+  "carbs_g": 56.9,
+  "salt_g": 4.6,
+  "other": {
+   "ビタミンB1": "0.26mg",
+   "ビタミンB2": "0.30mg",
+   "カルシウム": "246mg"
+  }
+ },
+ "nutrition_label": "1食（92g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "さけ",
+   "大豆",
+   "鶏肉",
+   "豚肉"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.acecook.co.jp/products/003465/",
+ "first_seen_at": "2026-11-30T07:20:24+09:00",
+ "detail_checked_at": "2026-11-30"
+}

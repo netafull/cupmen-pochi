@@ -1,0 +1,44 @@
+{
+ "chain": "myojo",
+ "product_id": "14053",
+ "name": "明星 チャルメラカップ 笑点 ふぐだし塩ラーメン",
+ "price_excl_tax": 252,
+ "price_label": null,
+ "launch_date": "2026-11-30",
+ "launch_month": null,
+ "net_amount": "68g（55g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881419048",
+ "nutrition": {
+  "kcal": 300.0,
+  "protein_g": 7.0,
+  "fat_g": 12.0,
+  "carbs_g": 40.9,
+  "salt_g": 4.3,
+  "other": {
+   "ビタミンB1": "0.90mg",
+   "ビタミンB2": "0.23mg",
+   "カルシウム": "94mg"
+  }
+ },
+ "nutrition_label": "1食（68g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "鶏肉",
+   "大豆",
+   "ごま",
+   "ゼラチン"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/14053/",
+ "first_seen_at": "2026-11-30T07:20:13+09:00",
+ "detail_checked_at": "2026-11-30"
+}
