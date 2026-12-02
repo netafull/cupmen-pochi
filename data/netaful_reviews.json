@@ -590,6 +590,18 @@
   ],
   "nissin": [
    {
+    "date": "2026-12-02T12:05:00",
+    "id": 216710,
+    "link": "https://netaful.jp/neta-eat/0216710.html",
+    "product_name": "そば食べてほしくて 篇",
+    "thumb": {
+     "height": 273,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/nissin-donbei-cm-001-485x273.jpg",
+     "width": 485
+    },
+    "title": "吉岡里帆“どんぎつね”のどん兵衛年末新CM「そば食べてほしくて 篇」公開！globe「DEPARTURES」の替え歌は「降りつもるコスト」"
+   },
+   {
     "date": "2026-10-25T14:00:00",
     "id": 211465,
     "link": "https://netaful.jp/conbini-meshi/0211465.html",
@@ -3257,13 +3269,8 @@
    }
   ]
  },
- "errors": [
-  "nissin tag=None page=1: JSON解析失敗 Expecting value [13942バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "myojo tag=None page=1: JSON解析失敗 Expecting value [13973バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "sanyo tag=None page=1: JSON解析失敗 Expecting value [14053バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "acecook tag=None page=1: JSON解析失敗 Expecting value [14071バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)"
- ],
- "fetched_at": "2026-12-02T07:28:42+09:00",
+ "errors": [],
+ "fetched_at": "2026-12-03T07:20:46+09:00",
  "matches": {
   "sanyo-11510": [
    211135
