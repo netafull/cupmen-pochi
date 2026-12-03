@@ -6,7 +6,8 @@
 会社別ページ・発売月別アーカイブ・検索・sitemapがある。終了は追わないので「販売中/終了」の区分は無い。
 
 日清・明星・サンヨー・エースコックの4社が対象。表示するのは事実(商品名・価格(税別)・内容量・発売日・
-発売地域・JAN・栄養成分・アレルゲン)と公式ページへのリンクだけ。画像・商品説明文・原材料名は載せない(保存もしていない)。
+発売地域・JAN・栄養成分)と公式ページへのリンクだけ。アレルゲン情報は転記せず、公式サイトへの案内で扱う。
+画像・商品説明文・原材料名は載せない(保存もしていない)。
 識別子の `chain` / `CHAINS` は会社(メーカー)のこと(回転寿司ポチのエンジンの名前を引き継いでいる)。
 """
 
@@ -1006,16 +1007,18 @@ def render_nutrition(item: dict) -> str:
 
 
 
-def render_allergens(item: dict) -> str:
-    a = item.get("allergens")
-    if a is None:
-        url = (CHAIN_OFFICIAL.get(item["chain"]) or {}).get("url")
-        src = item.get("official_url") or url
+def render_allergen_guidance(item: dict) -> str:
+    """アレルゲン情報は転記して表示しない(2026-12-04 オーナー決定)。公式への案内だけを出す。
+
+    誤りが食べた人の体に直結する情報なので、値は公式サイトで確認してもらう。
+    データの収集自体は続けている(表示だけの変更)。
+    """
+    url = (CHAIN_OFFICIAL.get(item["chain"]) or {}).get("url")
+    src = item.get("official_url") or url
+    if src:
         return ("<h2>アレルゲン</h2><p class='note'>アレルゲンは公式サイトでご確認ください："
-                f"{link_html('公式の商品ページ', src)}</p>") if src else ""
-    contains = a.get("contains") or []
-    text = "、".join(contains) if contains else "公式の表で「含む」とされた品目はありません"
-    return f"<h2>アレルゲン</h2><p class='tags'><strong>含む（特定原材料等28品目）：</strong>{esc(text)}</p>"
+                f"{link_html('公式の商品ページ', src)}</p>")
+    return "<h2>アレルゲン</h2><p class='note'>アレルゲンは公式サイトでご確認ください。</p>"
 
 
 def seo_title(item: dict, note: str = "") -> str:
@@ -1240,7 +1243,7 @@ def render_item_page(item: dict, all_items: list[dict] | None = None) -> str:
 </div>"""
 
     nutrition_html = render_nutrition(item)
-    allergen_html = render_allergens(item)
+    allergen_html = render_allergen_guidance(item)
     has_extras = bool(item.get("nutrition") or item.get("allergens"))
     mid_ad = render_ad_slot() if has_extras else ""
     bottom_ad = "" if has_extras else render_ad_slot()

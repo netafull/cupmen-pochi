@@ -123,6 +123,13 @@ class TestItemPage(unittest.TestCase):
         h = g.render_item_page(item(allergens=None))
         self.assertIn("アレルゲンは公式サイトでご確認ください", h)
 
+    def test_allergens_not_displayed_even_when_known(self):
+        # アレルゲンの値は転記して表示しない(2026-12-04 オーナー決定)。データがあっても案内だけを出す
+        h = g.render_item_page(item())
+        self.assertIn("アレルゲンは公式サイトでご確認ください", h)
+        self.assertNotIn("含む（特定原材料等28品目）", h)
+        self.assertNotIn("小麦、卵", h)
+
     def test_sanyo_month_note(self):
         h = g.render_item_page(item(chain="sanyo", launch_date=None, launch_month="2026-11"))
         self.assertIn("2026年11月", h)
