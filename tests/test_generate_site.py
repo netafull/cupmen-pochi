@@ -140,6 +140,15 @@ class TestItemPage(unittest.TestCase):
         for word in ("販売終了", "終了日", "再登場", "販売中", "昨季", "data-status"):
             self.assertNotIn(word, h)
 
+    def test_header_ad_above_crumbs_and_two_slots_total(self):
+        # 商品ページにもトップと同じヘッダー下広告を出す(2026-12-04 オーナー決定)。
+        # 位置はヘッダーのすぐ下・パンくずの上で、既存の本文側1枠と合わせて2枠になる
+        for it in (item(), item(nutrition=None, allergens=None)):
+            h = g.render_item_page(it)
+            self.assertEqual(h.count('<ins class="adsbygoogle"'), 2)
+            self.assertLess(h.index("</header>"), h.index('<ins class="adsbygoogle"'))
+            self.assertLess(h.index('<ins class="adsbygoogle"'), h.index('<nav class="crumbs">'))
+
     def test_seo(self):
         self.assertEqual(g.seo_title(item()), "日清食品「テストヌードル」の発売日・カロリー・価格")
         d = g.seo_description(item())

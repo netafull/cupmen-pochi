@@ -1276,7 +1276,10 @@ def render_item_page(item: dict, all_items: list[dict] | None = None) -> str:
     crumbs = breadcrumb_ld([(CONFIG["site_title"], site_url),
                             (chain_name, f"{site_url}companies/{item['chain']}/"),
                             (item["name"], canonical)])
-    return page_shell(seo_title(item, note), seo_description(item, note), body, canonical, extra_head=crumbs)
+    # ヘッダー下の広告枠はトップページと共通(2026-12-04 オーナー決定で商品ページにも追加)。
+    # 既存の本文中/末尾の1枠(mid_ad/bottom_ad)と合わせて商品ページは2枠になる
+    return page_shell(seo_title(item, note), seo_description(item, note), body, canonical,
+                      extra_head=crumbs, header_ad=True)
 
 
 # AIの学習データ集め専用のクローラーは断る。商品説明は各社公式サイトからの引用なので、
