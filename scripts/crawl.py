@@ -182,6 +182,10 @@ def ratio_ok(chain: str, n: int, today: str) -> bool:
 # 歯止め: 1回で「新規候補」が極端に多いときは、公式のページ構造・ID体系の変更とみなして記録しない。
 # 新規候補 = 一覧にあるが、baseline(初回に見えたID)にも、記録済みにも、除外済みにも無いもの。
 # 閾値は max(new_burst_min_by_chain, 一覧の件数×new_burst_ratio) を new_burst_abs_by_chain で頭打ち。
+# ただし一覧が小さい会社(日清11件・エースコック10件など)では、下限が一覧件数以上だと「全件が新規」でも
+# 候補数が閾値を超えられず歯止めが働かない。そこで下限が一覧の new_burst_small_list_ratio(既定0.7)倍を
+# 超えるときは、閾値を「一覧の7割(最低 new_burst_small_list_floor=3件)」にする(一覧の大半が新規なら止まる)。
+# 実績(2026-11-05〜12-05)の通常の回は日清・エースコックとも新規1〜3件。
 # 初回(baselineがまだ無い)は対象外。保留は翌日以降に候補が閾値以下に戻れば自然に再開する。
 # 3日連続で保留なら通知が「要判断」に変わる。
 BURST_KEY = "_suspected_restructure"
@@ -191,7 +195,12 @@ BURST_ESCALATE_DAYS = 3
 def burst_threshold(chain: str, list_size: int) -> int:
     lo = int((CONFIG.get("new_burst_min_by_chain") or {}).get(chain, CONFIG.get("new_burst_min", 10)))
     ratio = float(CONFIG.get("new_burst_ratio", 0.95))
-    limit = max(lo, int(list_size * ratio))
+    small = int(list_size * float(CONFIG.get("new_burst_small_list_ratio", 0.7)))
+    if small < lo:
+        # 小さい一覧: 下限(lo)をそのまま使うと一覧件数以上になり無意味。一覧の7割(最低floor件)にする
+        limit = max(int(CONFIG.get("new_burst_small_list_floor", 3)), small)
+    else:
+        limit = max(lo, int(list_size * ratio))
     cap = (CONFIG.get("new_burst_abs_by_chain") or {}).get(chain)
     return min(limit, int(cap)) if cap else limit
 
@@ -307,7 +316,12 @@ class Run:
 
     def fail_detail(self, pid: str, url: str, reason: str) -> None:
         self.st["failed"] += 1
-        self.pending[self.chain][pid] = {"url": url, "reason": reason, "checked_at": self.now}
+        prev = self.pending[self.chain].get(pid) or {}
+        self.pending[self.chain][pid] = {
+            "url": url, "reason": reason, "checked_at": self.now,
+            "first_failed_at": prev.get("first_failed_at") or self.now,
+            "attempts": int(prev.get("attempts") or 0) + 1,
+        }
 
     def new_product(self, pid: str, name: str, **fields) -> dict:
         """記録の骨格。**説明文・画像・原材料名は持たない**。"""
@@ -345,6 +359,8 @@ class Run:
             return
         order = sorted(todo, key=lambda pid: ((todo[pid].get("launch_date") or ""), _idkey(pid)), reverse=True)
         skips_changed = False
+        # 同じ会社の既存商品と名前が完全一致する新規候補は、重複ページを作らないよう記録せず pending に回す
+        names = {_norm_name(p.get("name")): p["product_id"] for p in load_chain_products(chain)} if order else {}
         for i, pid in enumerate(order):
             e = todo[pid]
             try:
@@ -370,13 +386,26 @@ class Run:
             except Exception as ex:  # noqa: BLE001
                 self.fail_detail(pid, e.get("url") or "", f"fetch_error: {type(ex).__name__}: {ex}")
                 continue
+            nm = _norm_name(product.get("name"))
+            dup = names.get(nm)
+            if nm and dup is not None and dup != pid:
+                self.fail_detail(pid, e.get("url") or "", f"duplicate_name: 既存の {dup} と商品名が同じ({nm})")
+                print(f"[WARNING] {chain}: 新規候補 {pid} は既存の {dup} と商品名が完全一致({nm})。"
+                      "重複ページを避けるため記録せず保留する", file=sys.stderr)
+                continue
             save_product(chain, product)
+            names[nm] = pid
             st["new_products"] += 1
             self.pending[chain].pop(pid, None)
         if skips_changed:
             save_json(SKIPPED_PATH, skip_all, sort_keys=True)
         if baseline is None and not st["blocked"]:
             save_baseline(chain, set(entries))
+
+
+def _norm_name(name) -> str:
+    """商品名の重複判定用の正規化(前後の空白を除くだけ)。"""
+    return (name or "").strip()
 
 
 def _idkey(pid: str) -> int:
@@ -414,6 +443,9 @@ def crawl_nissin(getter, pending: dict, stats: dict, today: str | None = None) -
         d = parsers.parse_nissin_detail(run.get_detail(e["url"]))
         if not d.get("name"):
             raise ValueError("商品名が読めない(構造変更の疑い)")
+        if not parsers.nissin_table_readable(d):
+            # 判定材料(お湯の目安量・麺量・荷姿)が全部読めない=表の構造変更の疑い。除外を永続させず pending で再試行
+            raise ValueError("詳細の表が読めない(構造変更の疑い)")
         if not parsers.nissin_is_cup(d):
             raise Skip("not_cup")
         return run.new_product(
@@ -556,7 +588,8 @@ def crawl_sanyo(getter, pending: dict, stats: dict, today: str | None = None) ->
             raise ValueError("商品名が読めない(構造変更の疑い)")
         name = d["name"]
         if not d.get("launch_month"):
-            raise Skip("no_launch_month", name)
+            # 発売月が空は「まだ情報が無い」可能性がある。除外を永続させず pending で毎日再試行する
+            raise ValueError("発売月が未掲載(情報が出たら記録する)")
         if d["launch_month"] < floor_month:
             raise Skip("before_record_from", name)
         if not parsers.sanyo_is_cup(name, d.get("packing")):

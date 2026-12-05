@@ -505,6 +505,12 @@ def acecook_is_cup(name: str | None, water: str | None) -> bool:
 _NISSIN_NOT_CUP_NAME = ("メシ", "スープ", "パック", "袋")
 
 
+def nissin_table_readable(detail: dict) -> bool:
+    """日清の詳細の表が読めたか。カップ判定の材料(お湯の目安量・麺量・荷姿)が1つでも取れていれば True。
+    全部 None なら表の構造変更の疑いで、「カップでない」とは判定できない。"""
+    return any(detail.get(k) for k in ("water", "net_label", "packing"))
+
+
 def nissin_is_cup(detail: dict) -> bool:
     """日清のカップ麺の判定。次をすべて満たすもの。
     ・詳細に「必要なお湯の目安量」がある(菓子・冷凍・チルドには無い)
