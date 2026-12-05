@@ -31,6 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import parsers  # noqa: E402
+from jsonio import BrokenJSONError, atomic_write_json, load_json_file  # noqa: E402,F401
 from fetch import BlockedError, NotFoundError, fetch  # noqa: E402
 
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
@@ -68,15 +69,12 @@ def today_jst() -> str:
 # ---------------------------------------------------------------------------
 
 def load_json(path: Path, default):
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except (FileNotFoundError, json.JSONDecodeError):
-        return default
+    """ファイルが無ければ default。あるのに壊れていれば BrokenJSONError で止める(既定値で続けない)。"""
+    return load_json_file(path, default)
 
 
 def save_json(path: Path, obj, **kw) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj, ensure_ascii=False, indent=1, **kw), encoding="utf-8")
+    atomic_write_json(path, obj, indent=1, **kw)
 
 
 def product_path(chain: str, product_id: str) -> Path:
@@ -699,8 +697,7 @@ def save_run_summary(stats: dict[str, dict], streaks: dict[str, int] | None = No
     out["streaks"] = streaks or {}
     listed = set(problems["list_failed"]) | set(problems["blocked"]) | set(problems["errors"])
     out["detail_failed"] = {c: s["failed"] for c, s in stats.items() if s.get("failed") and c not in listed}
-    RUN_SUMMARY.parent.mkdir(parents=True, exist_ok=True)
-    RUN_SUMMARY.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+    atomic_write_json(RUN_SUMMARY, out)
 
 
 CRAWLERS = {"nissin": crawl_nissin, "myojo": crawl_myojo, "sanyo": crawl_sanyo, "acecook": crawl_acecook}
