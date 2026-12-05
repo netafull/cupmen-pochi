@@ -73,11 +73,13 @@
  "recheck_days": 30,
  "recheck_max_per_run": 3,
  "list_drop_min_prev": {
-  "nissin": 15,
+  "nissin": 8,
   "myojo": 50,
   "sanyo": 30,
-  "acecook": 0
+  "acecook": 8
  },
+ "new_burst_small_list_ratio": 0.7,
+ "new_burst_small_list_floor": 3,
  "new_burst_min": 10,
  "new_burst_ratio": 0.95,
  "new_burst_min_by_chain": {
