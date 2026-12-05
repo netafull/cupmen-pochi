@@ -359,6 +359,39 @@ class TestItemPageSeo(unittest.TestCase):
         self.assertNotIn('"Product"', h)
 
 
+class TestListPageBreadcrumb(unittest.TestCase):
+    """一覧系ページ(アーカイブ・メーカー一覧・月別)にも BreadcrumbList が入る。"""
+
+    @staticmethod
+    def _els(h):
+        lds = re.findall(r'<script type="application/ld\+json">(\{"@context": "https://schema.org", "@type": "BreadcrumbList".*?)</script>', h)
+        assert len(lds) == 1
+        return json.loads(lds[0])["itemListElement"]
+
+    def _check(self, els, expected):
+        self.assertEqual([e["position"] for e in els], list(range(1, len(expected) + 1)))
+        self.assertEqual([(e["name"], e["item"]) for e in els], expected)
+
+    def test_archive_index(self):
+        base, title = g.CONFIG["site_url"], g.CONFIG["site_title"]
+        for items in ([], [item()]):
+            self._check(self._els(g.render_archive_index(items)),
+                        [(title, base), ("発売月別アーカイブ", base + "archive/")])
+
+    def test_companies_top(self):
+        base, title = g.CONFIG["site_url"], g.CONFIG["site_title"]
+        self._check(self._els(g.render_companies_top()),
+                    [(title, base), ("メーカー一覧", base + "companies/")])
+
+    def test_archive_month(self):
+        base, title = g.CONFIG["site_url"], g.CONFIG["site_title"]
+        label = f"{g.month_label('2026-09')}に発売"
+        h = g.render_grid_page(label, "d", [item()], base + "archive/2026-09/",
+                               extra_head=g.archive_month_breadcrumb_ld("2026-09"))
+        self._check(self._els(h), [(title, base), ("発売月別アーカイブ", base + "archive/"),
+                                   (label, base + "archive/2026-09/")])
+
+
 class TestCompanyPageSeo(unittest.TestCase):
     def test_title_and_description(self):
         items = [item(product_id=str(i), name=f"品{i}", launch_date=f"2026-10-0{i}") for i in range(1, 6)]

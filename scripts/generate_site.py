@@ -901,8 +901,17 @@ def render_archive_index(items: list[dict]) -> str:
 <div class="monthlist">
 {rows}
 </div>"""
+    site_url = CONFIG.get("site_url", "")
     return page_shell("発売月別アーカイブ", f"{CHAIN_LIST_TEXT}のカップ麺の新商品を、発売月ごとにまとめたアーカイブ",
-                      body, CONFIG.get("site_url", "") + "archive/")
+                      body, site_url + "archive/",
+                      extra_head=breadcrumb_ld([(CONFIG["site_title"], site_url), ("発売月別アーカイブ", site_url + "archive/")]))
+
+
+def archive_month_breadcrumb_ld(month: str) -> str:
+    """月別アーカイブ(/archive/YYYY-MM/)の BreadcrumbList。サイト名 > 発売月別アーカイブ > 月。"""
+    site_url = CONFIG.get("site_url", "")
+    return breadcrumb_ld([(CONFIG["site_title"], site_url), ("発売月別アーカイブ", site_url + "archive/"),
+                          (f"{month_label(month)}に発売", site_url + f"archive/{month}/")])
 
 
 def company_seo(chain_name: str, items: list[dict]) -> tuple[str, str]:
@@ -931,8 +940,10 @@ def company_seo(chain_name: str, items: list[dict]) -> tuple[str, str]:
 def render_companies_top() -> str:
     links = "\n".join(f'<a href="/companies/{c["slug"]}/">{esc(c["name"])}</a>' for c in CHAINS)
     body = f'<h1 class="page-title">メーカー一覧</h1><div class="chainlist">{links}</div>'
+    site_url = CONFIG.get("site_url", "")
     return page_shell("メーカー一覧", f"{CHAIN_LIST_TEXT}のカップ麺の新商品一覧", body,
-                      CONFIG.get("site_url", "") + "companies/")
+                      site_url + "companies/",
+                      extra_head=breadcrumb_ld([(CONFIG["site_title"], site_url), ("メーカー一覧", site_url + "companies/")]))
 
 
 NUTRITION_LABELS = [
@@ -1361,6 +1372,7 @@ def main() -> int:
         page = render_grid_page(
             f"{month_label(m)}に発売", f"{month_label(m)}に発売された{CHAIN_LIST_TEXT}のカップ麺の新商品一覧",
             month_items, CONFIG.get("site_url", "") + f"archive/{m}/",
+            extra_head=archive_month_breadcrumb_ld(m),
         )
         (mdir / "index.html").write_text(page, encoding="utf-8")
     stale_months = 0
