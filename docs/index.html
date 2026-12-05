@@ -174,7 +174,7 @@ footer { max-width: 980px; margin: 0 auto; padding: 16px; color: var(--muted); f
 <body>
 <header>
 <h1><a data-google-vignette="false" href="/"><img src="/assets/logo.png" alt="" width="44" height="44">カップ麺ポチ</a></h1>
-<p>日清食品・明星食品・サンヨー食品・エースコックのカップ麺の新商品を毎日記録し、発売日・価格・カロリーを後から引けるアーカイブにしています ｜ 最終更新: 2026年12月05日 07:20</p>
+<p>日清食品・明星食品・サンヨー食品・エースコックのカップ麺の新商品を毎日記録し、発売日・価格・カロリーを後から引けるアーカイブにしています ｜ 最終更新: 2026年12月05日 15:13</p>
 </header>
 <div class="ad-slot">
 <ins class="adsbygoogle"
@@ -202,6 +202,14 @@ placeholder="商品名で検索（例: カップヌードル、どん兵衛、�
   var results = document.getElementById('search-results');
   if (!box || !results) return;
   var index = null;
+  function esc(v) {
+    return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function safeUrl(u) {
+    u = String(u == null ? '' : u);
+    return (/^(https?:\/\/|\/)/.test(u) && u.indexOf('//') !== 0) ? u : '#';
+  }
   box.addEventListener('input', function () {
     var q = box.value.trim();
     if (!q) { results.innerHTML = ''; return; }
@@ -211,9 +219,9 @@ placeholder="商品名で検索（例: カップヌードル、どん兵衛、�
         return it.n.toLowerCase().indexOf(lower) !== -1;
       }).slice(0, 50);
       results.innerHTML = hits.map(function (it) {
-        return '<a data-google-vignette="false" class="item" data-chain="' + it.c + '" href="' + it.u + '">' +
-          '<div class="badge">' + it.cn + '</div><div class="t">' + it.n +
-          '</div><div class="meta">' + (it.d || '') + '</div></a>';
+        return '<a data-google-vignette="false" class="item" data-chain="' + esc(it.c) + '" href="' + esc(safeUrl(it.u)) + '">' +
+          '<div class="badge">' + esc(it.cn) + '</div><div class="t">' + esc(it.n) +
+          '</div><div class="meta">' + esc(it.d || '') + '</div></a>';
       }).join('');
     }
     if (index) { render(); return; }
