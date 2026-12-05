@@ -18,8 +18,12 @@ import html
 import json
 import re
 import shutil
+import sys
 import unicodedata
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from jsonio import atomic_write_json, load_json_file  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
@@ -187,10 +191,8 @@ def load_all_products() -> list[dict]:
         if not d.is_dir():
             continue
         for f in sorted(d.glob("*.json")):
-            try:
-                items.append(json.loads(f.read_text(encoding="utf-8")))
-            except json.JSONDecodeError:
-                continue
+            # 壊れた商品JSONは黙って飛ばさず止める(飛ばすとそのページが掃除で消え、sitemapからも消える)
+            items.append(load_json_file(f, None))
     return items
 
 
@@ -1411,9 +1413,7 @@ def main() -> int:
             f.unlink()
             stale_items += 1
 
-    (DOCS / "search-index.json").write_text(
-        json.dumps(build_search_index(items), ensure_ascii=False), encoding="utf-8"
-    )
+    atomic_write_json(DOCS / "search-index.json", build_search_index(items))
     (DOCS / "sitemap.xml").write_text(generate_sitemap(items, months), encoding="utf-8")
     (DOCS / "robots.txt").write_text(generate_robots(), encoding="utf-8")
     (DOCS / "CNAME").write_text(
