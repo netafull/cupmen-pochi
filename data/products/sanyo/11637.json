@@ -1,0 +1,44 @@
+{
+ "chain": "sanyo",
+ "product_id": "11637",
+ "name": "サッポロ一番 みそラーメン タテビッグ こんなに野菜も麺も！？",
+ "price_excl_tax": 288,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": "2026-12",
+ "net_amount": "105g（85g）",
+ "net_label": "めん重量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4901734063629",
+ "nutrition": {
+  "kcal": 471.0,
+  "protein_g": 9.9,
+  "fat_g": 19.9,
+  "carbs_g": 63.1,
+  "salt_g": 6.5,
+  "other": {
+   "食塩相当量(めん・かやく)": "2.0g",
+   "食塩相当量(スープ)": "4.5g",
+   "ビタミンB1": "0.33mg",
+   "ビタミンB2": "0.34mg",
+   "カルシウム": "192mg"
+  }
+ },
+ "nutrition_label": "1食（105g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "ごま",
+   "大豆",
+   "鶏肉",
+   "豚肉"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.sanyofoods.co.jp/products/11637/",
+ "first_seen_at": "2026-12-06T07:20:28+09:00",
+ "detail_checked_at": "2026-12-06"
+}
