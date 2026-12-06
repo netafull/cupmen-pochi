@@ -1,0 +1,34 @@
+{
+ "chain": "nissin",
+ "product_id": "14044",
+ "name": "日清の最強どん兵衛 鴨だしそば",
+ "price_excl_tax": 309,
+ "price_label": null,
+ "launch_date": "2026-12-07",
+ "launch_month": null,
+ "net_amount": "103g（66g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902105296820",
+ "nutrition": {
+  "kcal": 423.0,
+  "protein_g": 11.9,
+  "fat_g": 19.7,
+  "carbs_g": 49.6,
+  "salt_g": 5.4,
+  "other": {
+   "ビタミンB1": "0.34mg",
+   "ビタミンB2": "0.40mg",
+   "カルシウム": "137mg",
+   "カリウム": "476mg",
+   "リン": "242mg"
+  }
+ },
+ "nutrition_label": "1食（103g）当たり",
+ "allergens": null,
+ "discontinued": false,
+ "official_url": "https://www.nissin.com/jp/product/items/14044/",
+ "first_seen_at": "2026-12-07T07:20:18+09:00",
+ "detail_checked_at": "2026-12-07"
+}

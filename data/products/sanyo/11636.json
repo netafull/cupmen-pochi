@@ -1,0 +1,44 @@
+{
+ "chain": "sanyo",
+ "product_id": "11636",
+ "name": "サッポロ一番 塩らーめんどんぶり まさかのうどん！？",
+ "price_excl_tax": 236,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": "2026-12",
+ "net_amount": "66g（55g）",
+ "net_label": "めん重量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4901734064091",
+ "nutrition": {
+  "kcal": 277.0,
+  "protein_g": 5.6,
+  "fat_g": 10.7,
+  "carbs_g": 39.5,
+  "salt_g": 5.2,
+  "other": {
+   "食塩相当量(めん・かやく)": "1.4g",
+   "食塩相当量(スープ)": "3.8g",
+   "ビタミンB1": "0.22mg",
+   "ビタミンB2": "0.30mg",
+   "カルシウム": "127mg"
+  }
+ },
+ "nutrition_label": "1食（66g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "乳成分",
+   "ごま",
+   "さば",
+   "大豆",
+   "鶏肉",
+   "豚肉"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.sanyofoods.co.jp/products/11636/",
+ "first_seen_at": "2026-12-07T07:20:31+09:00",
+ "detail_checked_at": "2026-12-07"
+}

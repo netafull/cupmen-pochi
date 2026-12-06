@@ -1,0 +1,34 @@
+{
+ "chain": "nissin",
+ "product_id": "14043",
+ "name": "カップヌードル 明太クリーミーシーフード ビッグ",
+ "price_excl_tax": 298,
+ "price_label": null,
+ "launch_date": "2026-12-07",
+ "launch_month": null,
+ "net_amount": "100g（80g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902105301869",
+ "nutrition": {
+  "kcal": 471.0,
+  "protein_g": 10.9,
+  "fat_g": 21.4,
+  "carbs_g": 58.8,
+  "salt_g": 5.8,
+  "other": {
+   "ビタミンB1": "0.86mg",
+   "ビタミンB2": "0.36mg",
+   "カルシウム": "121mg",
+   "カリウム": "176mg",
+   "リン": "137mg"
+  }
+ },
+ "nutrition_label": "1食（100g）当たり",
+ "allergens": null,
+ "discontinued": false,
+ "official_url": "https://www.nissin.com/jp/product/items/14043/",
+ "first_seen_at": "2026-12-07T07:20:18+09:00",
+ "detail_checked_at": "2026-12-07"
+}

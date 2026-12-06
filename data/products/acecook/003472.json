@@ -1,0 +1,41 @@
+{
+ "chain": "acecook",
+ "product_id": "003472",
+ "name": "タテ型 飲み干す一杯 あさりだし醤油バター味ラーメン",
+ "price_excl_tax": 187,
+ "price_label": null,
+ "launch_date": "2026-12-07",
+ "launch_month": null,
+ "net_amount": "60g（めん 50g）",
+ "net_label": null,
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4901071411336",
+ "nutrition": {
+  "kcal": 266.0,
+  "protein_g": 5.3,
+  "fat_g": 10.5,
+  "carbs_g": 37.6,
+  "salt_g": 3.7,
+  "other": {
+   "ビタミンB1": "0.19mg",
+   "ビタミンB2": "0.22mg",
+   "カルシウム": "176mg"
+  }
+ },
+ "nutrition_label": "1食（60g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "大豆",
+   "鶏肉",
+   "豚肉"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.acecook.co.jp/products/003472/",
+ "first_seen_at": "2026-12-07T07:20:37+09:00",
+ "detail_checked_at": "2026-12-07"
+}
