@@ -9,6 +9,14 @@ on:
   # 発火元: Cloud Schedulerのジョブ(運営者の確認後に作成する予定。名前は cupmen-pochi-update、
   #   毎朝9:00 JSTに1日1回を想定)。カップ麺の新商品の掲載は日次で十分。
   workflow_dispatch:
+    inputs:
+      pages_only:
+        # 手動実行用。true にすると公式サイトの巡回・ネタフルのレビュー照合・新着の通知を飛ばし、
+        # サイトの生成だけを行う(表示の変更をすぐ本番に出したいとき用。数十秒で終わる)。
+        # Cloud Scheduler からの定期実行は inputs を渡さないので false のまま(従来どおり全部やる)
+        description: "ページだけ作り直す（巡回しない）"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -33,10 +41,12 @@ jobs:
           python-version: "3.12"
 
       - name: 新商品を取得
+        if: ${{ !inputs.pages_only }}
         # 標準ライブラリだけ(pip install は不要)
         run: python3 scripts/crawl.py
 
       - name: ネタフルのレビュー記事を取得・照合
+        if: ${{ !inputs.pages_only }}
         # ネタフル側の失敗はサイト更新全体を止めない(スクリプト内でエラーを記録するだけで常に正常終了する)
         run: python3 scripts/fetch_netaful_reviews.py
 
@@ -74,7 +84,7 @@ jobs:
       #   再開: gh variable delete NTFY_PAUSED          -R netafull/cupmen-pochi
       # 注意: 失敗通知も止まるので、停止中は更新が止まっても鳴らない
       - name: 新商品を通知
-        if: success() && vars.NTFY_PAUSED != 'true'
+        if: success() && vars.NTFY_PAUSED != 'true' && !inputs.pages_only
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python3 scripts/notify.py --summary
