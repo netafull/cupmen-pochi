@@ -50,6 +50,11 @@ jobs:
         # ネタフル側の失敗はサイト更新全体を止めない(スクリプト内でエラーを記録するだけで常に正常終了する)
         run: python3 scripts/fetch_netaful_reviews.py
 
+      - name: アクセスランキングを取得
+        # pages_only でも取る(表示の更新が目的のため)。config.json の ranking_url が空なら何もしない。
+        # 取得失敗・形式不正でもスクリプト内で握りつぶして常に正常終了し、保存済みのデータで生成を続ける
+        run: python3 scripts/access_ranking.py
+
       - name: サイトを生成
         run: python3 scripts/generate_site.py
 
