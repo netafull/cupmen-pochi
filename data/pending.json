@@ -3,8 +3,8 @@
  "myojo": {},
  "nissin": {
   "14072": {
-   "attempts": 5,
-   "checked_at": "2026-12-11T07:20:21+09:00",
+   "attempts": 6,
+   "checked_at": "2026-12-12T07:20:10+09:00",
    "first_failed_at": "2026-12-07T07:20:18+09:00",
    "reason": "fetch_error: ValueError: 詳細の表が読めない(構造変更の疑い)",
    "url": "https://www.nissin.com/jp/product/items/14072/"
