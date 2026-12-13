@@ -1,0 +1,43 @@
+{
+ "chain": "acecook",
+ "product_id": "003475",
+ "name": "大吉 蟹だし塩ラーメン",
+ "price_excl_tax": 255,
+ "price_label": null,
+ "launch_date": "2026-12-14",
+ "launch_month": null,
+ "net_amount": "70g（めん 60g）",
+ "net_label": null,
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4901071411497",
+ "nutrition": {
+  "kcal": 303.0,
+  "protein_g": 6.3,
+  "fat_g": 11.5,
+  "carbs_g": 43.6,
+  "salt_g": 5.5,
+  "other": {
+   "ビタミンB1": "0.25mg",
+   "ビタミンB2": "0.28mg",
+   "カルシウム": "272mg"
+  }
+ },
+ "nutrition_label": "1食（70g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "かに",
+   "大豆",
+   "鶏肉",
+   "豚肉"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.acecook.co.jp/products/003475/",
+ "first_seen_at": "2026-12-14T07:20:29+09:00",
+ "detail_checked_at": "2026-12-14"
+}

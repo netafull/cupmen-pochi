@@ -1,0 +1,34 @@
+{
+ "chain": "nissin",
+ "product_id": "14045",
+ "name": "カップヌードル ドミノ・ピザ チリトマト",
+ "price_excl_tax": 248,
+ "price_label": null,
+ "launch_date": "2026-12-14",
+ "launch_month": null,
+ "net_amount": "81g（60g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902105299883",
+ "nutrition": {
+  "kcal": 390.0,
+  "protein_g": 8.2,
+  "fat_g": 18.7,
+  "carbs_g": 47.3,
+  "salt_g": 4.6,
+  "other": {
+   "ビタミンB1": "0.83mg",
+   "ビタミンB2": "0.33mg",
+   "カルシウム": "129mg",
+   "カリウム": "205mg",
+   "リン": "104mg"
+  }
+ },
+ "nutrition_label": "1食（81g）当たり",
+ "allergens": null,
+ "discontinued": false,
+ "official_url": "https://www.nissin.com/jp/product/items/14045/",
+ "first_seen_at": "2026-12-14T07:20:10+09:00",
+ "detail_checked_at": "2026-12-14"
+}

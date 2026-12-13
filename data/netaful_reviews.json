@@ -590,6 +590,30 @@
   ],
   "nissin": [
    {
+    "date": "2026-12-13T19:00:00",
+    "id": 219092,
+    "link": "https://netaful.jp/conbini-meshi/0219092.html",
+    "product_name": "カップヌードル 冬の濃厚ミルクシーフードヌードル",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/cupnoodle-milk-seafood-006-485x364.jpg",
+     "width": 485
+    },
+    "title": "「カップヌードル 冬の濃厚ミルクシーフードヌードル」ミルクが濃厚で思わず完飲！シーフードとミルクはなぜこんなに合うのだろう？"
+   },
+   {
+    "date": "2026-12-13T18:30:00",
+    "id": 219077,
+    "link": "https://netaful.jp/news/0219077.html",
+    "product_name": "コンビニエンスウェア",
+    "thumb": {
+     "height": 273,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/dime-trend-award-2026-001-485x273.jpg",
+     "width": 485
+    },
+    "title": "小学館DIMEトレンド大賞2026、大賞はファミマ「コンビニエンスウェア」｜部門賞に冷しカップヌードルやRay-Ban Metaなど"
+   },
+   {
     "date": "2026-12-02T12:05:00",
     "id": 216710,
     "link": "https://netaful.jp/neta-eat/0216710.html",
@@ -3270,8 +3294,11 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-13T07:20:46+09:00",
+ "fetched_at": "2026-12-14T07:20:58+09:00",
  "matches": {
+  "nissin-13996": [
+   219092
+  ],
   "sanyo-11510": [
    211135
   ]

@@ -1,0 +1,39 @@
+{
+ "chain": "acecook",
+ "product_id": "003474",
+ "name": "大吉 鯛だし中華そば",
+ "price_excl_tax": 255,
+ "price_label": null,
+ "launch_date": "2026-12-14",
+ "launch_month": null,
+ "net_amount": "69g（めん 60g）",
+ "net_label": null,
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4901071411473",
+ "nutrition": {
+  "kcal": 299.0,
+  "protein_g": 6.9,
+  "fat_g": 11.1,
+  "carbs_g": 42.9,
+  "salt_g": 4.9,
+  "other": {
+   "ビタミンB1": "0.25mg",
+   "ビタミンB2": "0.28mg",
+   "カルシウム": "230mg"
+  }
+ },
+ "nutrition_label": "1食（69g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "さけ",
+   "大豆"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.acecook.co.jp/products/003474/",
+ "first_seen_at": "2026-12-14T07:20:29+09:00",
+ "detail_checked_at": "2026-12-14"
+}
