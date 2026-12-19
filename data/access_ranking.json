@@ -1,10 +1,10 @@
 {
   "version": 1,
   "site": "cupmen",
-  "generated_at": "2026-12-19T07:20:52+09:00",
+  "generated_at": "2026-12-20T07:20:52+09:00",
   "period": {
-    "start": "2026-12-12",
-    "end": "2026-12-18"
+    "start": "2026-12-13",
+    "end": "2026-12-19"
   },
   "items": [
     {
@@ -13,42 +13,50 @@
     },
     {
       "rank": 2,
-      "path": "/items/acecook-003429.html"
+      "path": "/items/myojo-14052.html"
     },
     {
       "rank": 3,
-      "path": "/items/acecook-003460.html"
+      "path": "/items/acecook-003429.html"
     },
     {
       "rank": 4,
-      "path": "/items/acecook-003463.html"
+      "path": "/items/acecook-003460.html"
     },
     {
       "rank": 5,
-      "path": "/items/acecook-003474.html"
+      "path": "/items/acecook-003463.html"
     },
     {
       "rank": 6,
-      "path": "/items/nissin-13997.html"
+      "path": "/items/acecook-003474.html"
     },
     {
       "rank": 7,
-      "path": "/items/nissin-14045.html"
+      "path": "/items/myojo-14026.html"
     },
     {
       "rank": 8,
-      "path": "/items/sanyo-11512.html"
+      "path": "/items/nissin-13997.html"
     },
     {
       "rank": 9,
-      "path": "/items/sanyo-11575.html"
+      "path": "/items/nissin-14045.html"
     },
     {
       "rank": 10,
-      "path": "/items/sanyo-11582.html"
+      "path": "/items/sanyo-11512.html"
     },
     {
       "rank": 11,
+      "path": "/items/sanyo-11575.html"
+    },
+    {
+      "rank": 12,
+      "path": "/items/sanyo-11582.html"
+    },
+    {
+      "rank": 13,
       "path": "/items/sanyo-11637.html"
     }
   ]
