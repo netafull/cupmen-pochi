@@ -1,0 +1,44 @@
+{
+ "chain": "myojo",
+ "product_id": "14076",
+ "name": "明星 博多ラーメン和(かず)監修 バリカタ豚骨ラーメン",
+ "price_excl_tax": 358,
+ "price_label": null,
+ "launch_date": "2026-12-21",
+ "launch_month": null,
+ "net_amount": "120g（70g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881410137",
+ "nutrition": {
+  "kcal": 448.0,
+  "protein_g": 14.4,
+  "fat_g": 14.9,
+  "carbs_g": 64.0,
+  "salt_g": 9.4,
+  "other": {
+   "ビタミンB1": "0.23mg",
+   "ビタミンB2": "0.30mg",
+   "カルシウム": "502mg"
+  }
+ },
+ "nutrition_label": "1食（120g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "鶏肉",
+   "大豆",
+   "ごま",
+   "ゼラチン"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/14076/",
+ "first_seen_at": "2026-12-21T07:20:22+09:00",
+ "detail_checked_at": "2026-12-21"
+}

@@ -1,0 +1,42 @@
+{
+ "chain": "acecook",
+ "product_id": "003477",
+ "name": "タテロング わかめ番長 にんにくしょうゆ味ラーメン",
+ "price_excl_tax": 298,
+ "price_label": null,
+ "launch_date": "2026-12-21",
+ "launch_month": null,
+ "net_amount": "97g（めん 70g）",
+ "net_label": null,
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4901071411541",
+ "nutrition": {
+  "kcal": 373.0,
+  "protein_g": 9.4,
+  "fat_g": 14.1,
+  "carbs_g": 54.1,
+  "salt_g": 7.0,
+  "other": {
+   "ビタミンB1": "1.14mg",
+   "ビタミンB2": "0.32mg",
+   "カルシウム": "292mg"
+  }
+ },
+ "nutrition_label": "1食（97g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "ごま",
+   "大豆",
+   "鶏肉",
+   "豚肉"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.acecook.co.jp/products/003477/",
+ "first_seen_at": "2026-12-21T07:20:31+09:00",
+ "detail_checked_at": "2026-12-21"
+}
