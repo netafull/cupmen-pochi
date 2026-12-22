@@ -1,0 +1,34 @@
+{
+ "chain": "nissin",
+ "product_id": "14061",
+ "name": "日清焼そばU.F.O.大盛 ぶっ濃い 汁なし豚ニンニク醤油",
+ "price_excl_tax": 348,
+ "price_label": null,
+ "launch_date": "2027-01-04",
+ "launch_month": null,
+ "net_amount": "166g（130g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902105300190",
+ "nutrition": {
+  "kcal": 735.0,
+  "protein_g": 14.3,
+  "fat_g": 30.0,
+  "carbs_g": 101.9,
+  "salt_g": 6.1,
+  "other": {
+   "ビタミンB1": "0.58mg",
+   "ビタミンB2": "1.07mg",
+   "カルシウム": "298mg",
+   "カリウム": "406mg",
+   "リン": "216mg"
+  }
+ },
+ "nutrition_label": "1食（166g）当たり",
+ "allergens": null,
+ "discontinued": false,
+ "official_url": "https://www.nissin.com/jp/product/items/14061/",
+ "first_seen_at": "2026-12-23T07:20:10+09:00",
+ "detail_checked_at": "2026-12-23"
+}
