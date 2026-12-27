@@ -1,0 +1,44 @@
+{
+ "chain": "myojo",
+ "product_id": "14077",
+ "name": "明星 一平ちゃん夜店の焼そば 大盛 紅白マヨ合戦",
+ "price_excl_tax": 368,
+ "price_label": null,
+ "launch_date": "2026-12-28",
+ "launch_month": null,
+ "net_amount": "179g（130g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881459730",
+ "nutrition": {
+  "kcal": 777.0,
+  "protein_g": 12.9,
+  "fat_g": 34.3,
+  "carbs_g": 104.1,
+  "salt_g": 6.5,
+  "other": {
+   "ビタミンB1": "0.45mg",
+   "ビタミンB2": "0.45mg",
+   "カルシウム": "202mg"
+  }
+ },
+ "nutrition_label": "1食（179g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "牛肉",
+   "大豆",
+   "りんご",
+   "オレンジ"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/14077/",
+ "first_seen_at": "2026-12-28T07:20:15+09:00",
+ "detail_checked_at": "2026-12-28"
+}
