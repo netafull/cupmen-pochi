@@ -1,0 +1,58 @@
+{
+ "chain": "myojo",
+ "product_id": "13683",
+ "name": "明星 ニッポンの神チェーン 魂心家 (こんしんや) 濃厚豚骨醤油",
+ "price_excl_tax": 261,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "105g（75g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881409100",
+ "nutrition": {
+  "kcal": 475.0,
+  "protein_g": 10.0,
+  "fat_g": 19.4,
+  "carbs_g": 65.2,
+  "salt_g": 6.3,
+  "other": {
+   "ビタミンB1": "0.28mg",
+   "ビタミンB2": "0.37mg",
+   "カルシウム": "142mg"
+  }
+ },
+ "nutrition_label": "1食（105g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "鶏肉",
+   "大豆",
+   "ゼラチン"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/13683/",
+ "first_seen_at": "2026-12-30T07:20:15+09:00",
+ "detail_checked_at": "2026-12-30",
+ "category": "カップ麺",
+ "origin_launch_date": "2026-03-16",
+ "renew_date": null,
+ "limited_kind": "定番",
+ "regular_since": "2026-12-30",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-30",
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price_excl_tax": 261,
+   "price_label": null
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "chain": "myojo",
+ "product_id": "13099",
+ "name": "明星 ロカボＮＯＯＤＬＥＳ 濃厚コク旨豚骨",
+ "price_excl_tax": 252,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "56g（40g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881457651",
+ "nutrition": {
+  "kcal": 190.0,
+  "protein_g": 10.1,
+  "fat_g": 7.4,
+  "carbs_g": 31.6,
+  "salt_g": 3.7,
+  "other": {
+   "カルシウム": "88mg"
+  }
+ },
+ "nutrition_label": "1食（56g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "鶏肉",
+   "大豆",
+   "ごま",
+   "ゼラチン"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/13099/",
+ "first_seen_at": "2026-12-30T07:20:15+09:00",
+ "detail_checked_at": "2026-12-30",
+ "category": "カップ麺",
+ "origin_launch_date": "2025-03-31",
+ "renew_date": null,
+ "limited_kind": "定番",
+ "regular_since": "2026-12-30",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-30",
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price_excl_tax": 252,
+   "price_label": null
+  }
+ ]
+}

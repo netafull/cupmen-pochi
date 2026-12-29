@@ -1,0 +1,57 @@
+{
+ "chain": "sanyo",
+ "product_id": "9151",
+ "name": "サッポロ一番 みそラーメン",
+ "price_excl_tax": 136,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "100g（90g）",
+ "net_label": "めん重量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4901734000020",
+ "nutrition": {
+  "kcal": 448.0,
+  "protein_g": 10.3,
+  "fat_g": 17.2,
+  "carbs_g": 62.9,
+  "salt_g": 5.8,
+  "other": {
+   "食塩相当量(めん・やくみ)": "1.9g",
+   "食塩相当量(スープ)": "3.9g",
+   "ビタミンB1": "0.33mg",
+   "ビタミンB2": "0.58mg",
+   "カルシウム": "217mg"
+  }
+ },
+ "nutrition_label": "1食（100g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "乳成分",
+   "ごま",
+   "大豆",
+   "鶏肉",
+   "豚肉"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.sanyofoods.co.jp/products/9151/",
+ "first_seen_at": "2026-12-30T07:20:59+09:00",
+ "detail_checked_at": "2026-12-30",
+ "origin_launch_month": "1968-09",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-30",
+ "category": null,
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-30",
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price_excl_tax": 136,
+   "price_label": null
+  }
+ ]
+}

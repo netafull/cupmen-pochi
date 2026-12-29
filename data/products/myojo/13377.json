@@ -1,0 +1,59 @@
+{
+ "chain": "myojo",
+ "product_id": "13377",
+ "name": "明星 中華三昧 タテ型ビッグ 榮林 トマト酸辣湯麺",
+ "price_excl_tax": 300,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "98g（70g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881458610",
+ "nutrition": {
+  "kcal": 377.0,
+  "protein_g": 8.5,
+  "fat_g": 8.3,
+  "carbs_g": 67.1,
+  "salt_g": 6.9,
+  "other": {
+   "ビタミンB1": "1.01mg",
+   "ビタミンB2": "0.36mg",
+   "カルシウム": "148mg"
+  }
+ },
+ "nutrition_label": "1食（98g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "鶏肉",
+   "さば",
+   "大豆",
+   "ごま"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/13377/",
+ "first_seen_at": "2026-12-30T07:20:15+09:00",
+ "detail_checked_at": "2026-12-30",
+ "category": "カップ麺(ビッグ)",
+ "origin_launch_date": "2021-10-04",
+ "renew_date": "2025-09-29",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-30",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-30",
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price_excl_tax": 300,
+   "price_label": null
+  }
+ ]
+}

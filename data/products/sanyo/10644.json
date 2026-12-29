@@ -1,0 +1,59 @@
+{
+ "chain": "sanyo",
+ "product_id": "10644",
+ "name": "サッポロ一番 塩とんこつらーめんミニどんぶり",
+ "price_excl_tax": 156,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "44g（30g）",
+ "net_label": "めん重量",
+ "sales_area": "全国 ※",
+ "ec_only": false,
+ "jan": "4901734059530",
+ "nutrition": {
+  "kcal": 195.0,
+  "protein_g": 4.1,
+  "fat_g": 7.4,
+  "carbs_g": 27.9,
+  "salt_g": 2.8,
+  "other": {
+   "食塩相当量(めん・かやく)": "0.8g",
+   "食塩相当量(スープ)": "2.0g",
+   "ビタミンB1": "0.28mg",
+   "ビタミンB2": "0.28mg",
+   "カルシウム": "79mg"
+  }
+ },
+ "nutrition_label": "1食（44g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "ごま",
+   "さば",
+   "大豆",
+   "鶏肉",
+   "豚肉"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.sanyofoods.co.jp/products/10644/",
+ "first_seen_at": "2026-12-30T07:20:59+09:00",
+ "detail_checked_at": "2026-12-30",
+ "origin_launch_month": "2025-10",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-30",
+ "category": null,
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-30",
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price_excl_tax": 156,
+   "price_label": null
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "chain": "myojo",
+ "product_id": "13295",
+ "name": "明星庵 天ぷらそば 大盛",
+ "price_excl_tax": 252,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "112g（85g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881439596",
+ "nutrition": {
+  "kcal": 523.0,
+  "protein_g": 10.2,
+  "fat_g": 23.9,
+  "carbs_g": 66.7,
+  "salt_g": 7.1,
+  "other": {
+   "ビタミンB1": "0.30mg",
+   "ビタミンB2": "0.30mg"
+  }
+ },
+ "nutrition_label": "1食（112g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "そば",
+   "卵",
+   "乳成分",
+   "えび",
+   "さば",
+   "大豆",
+   "ごま",
+   "ゼラチン"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/13295/",
+ "first_seen_at": "2026-12-30T07:20:15+09:00",
+ "detail_checked_at": "2026-12-30",
+ "category": "カップ麺(ビッグ)",
+ "origin_launch_date": "2023-11-06",
+ "renew_date": "2025-08-25",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-30",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-30",
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price_excl_tax": 252,
+   "price_label": null
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "chain": "myojo",
+ "product_id": "13203",
+ "name": "明星 一平ちゃん夜店の焼そば 大盛",
+ "price_excl_tax": 298,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "175g（130g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881404570",
+ "nutrition": {
+  "kcal": 760.0,
+  "protein_g": 12.3,
+  "fat_g": 32.0,
+  "carbs_g": 105.8,
+  "salt_g": 6.6,
+  "other": {
+   "ビタミンB1": "0.44mg",
+   "ビタミンB2": "0.46mg",
+   "カルシウム": "193mg"
+  }
+ },
+ "nutrition_label": "1食（175g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "豚肉",
+   "牛肉",
+   "大豆",
+   "ごま",
+   "りんご",
+   "オレンジ"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/13203/",
+ "first_seen_at": "2026-12-30T07:20:15+09:00",
+ "detail_checked_at": "2026-12-30",
+ "category": "焼そば(ビッグ)",
+ "origin_launch_date": "1997-01-01",
+ "renew_date": "2025-07-07",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-30",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-30",
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price_excl_tax": 298,
+   "price_label": null
+  }
+ ]
+}

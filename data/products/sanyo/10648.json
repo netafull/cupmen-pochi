@@ -1,0 +1,59 @@
+{
+ "chain": "sanyo",
+ "product_id": "10648",
+ "name": "サッポロ一番 カップスター カレーうどん",
+ "price_excl_tax": 236,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "80g（55g）",
+ "net_label": "めん重量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4901734051817",
+ "nutrition": {
+  "kcal": 362.0,
+  "protein_g": 6.1,
+  "fat_g": 14.8,
+  "carbs_g": 51.1,
+  "salt_g": 4.5,
+  "other": {
+   "食塩相当量(めん・かやく)": "1.5g",
+   "食塩相当量(スープ)": "3.0g",
+   "ビタミンB1": "0.92mg",
+   "ビタミンB2": "0.33mg",
+   "カルシウム": "142mg"
+  }
+ },
+ "nutrition_label": "1食（80g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "牛肉",
+   "さば",
+   "大豆",
+   "鶏肉",
+   "豚肉"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.sanyofoods.co.jp/products/10648/",
+ "first_seen_at": "2026-12-30T07:20:59+09:00",
+ "detail_checked_at": "2026-12-30",
+ "origin_launch_month": "1991-06",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-30",
+ "category": null,
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-30",
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price_excl_tax": 236,
+   "price_label": null
+  }
+ ]
+}

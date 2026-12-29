@@ -159,6 +159,12 @@ footer { max-width: 980px; margin: 0 auto; padding: 16px; color: var(--muted); f
 .ad-slot:has(ins[data-ad-status="unfilled"]) { display: none; }
 /* カード一覧(.grid)の中に差し込まれる枠は、カード1枚ぶんのマス(列幅)を使う */
 .grid > .ad-slot { max-width: none; margin: 0; }
+/* 定番(2026-12-29から。会社別ページの末尾の節・商品ページの価格の記録) */
+.regular-menu { margin-top: 28px; }
+.regular-menu h2 { font-size: 17px; margin: 0 0 6px; }
+.regular-menu .lead { color: var(--muted); font-size: 13px; margin-bottom: 4px; }
+.regular-menu h3 { font-size: 15px; margin: 18px 0 8px; padding-left: 8px; border-left: 4px solid var(--line); }
+.detail table.price-history { max-width: 420px; margin-bottom: 4px; }
 .chain-group[data-chain="nissin"] h3 { border-color: var(--nissin); }
 .item[data-chain="nissin"] .badge { background: var(--nissin); }
 .chain-group[data-chain="myojo"] h3 { border-color: var(--myojo); }

@@ -1,0 +1,58 @@
+{
+ "chain": "myojo",
+ "product_id": "13205",
+ "name": "明星 チャルメラどんぶり コーンとんこつラーメン",
+ "price_excl_tax": 252,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "82g（65g）",
+ "net_label": "麺量",
+ "sales_area": "九州・沖縄",
+ "ec_only": false,
+ "jan": "4902881420525",
+ "nutrition": {
+  "kcal": 377.0,
+  "protein_g": 7.6,
+  "fat_g": 16.2,
+  "carbs_g": 50.3,
+  "salt_g": 5.9,
+  "other": {
+   "ビタミンB1": "0.17mg",
+   "ビタミンB2": "0.21mg",
+   "カルシウム": "92mg"
+  }
+ },
+ "nutrition_label": "1食（82g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "鶏肉",
+   "大豆",
+   "ごま"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/13205/",
+ "first_seen_at": "2026-12-30T07:20:15+09:00",
+ "detail_checked_at": "2026-12-30",
+ "category": "カップ麺",
+ "origin_launch_date": "1978-10-01",
+ "renew_date": "2025-07-14",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-30",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-30",
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price_excl_tax": 252,
+   "price_label": null
+  }
+ ]
+}

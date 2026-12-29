@@ -1,0 +1,58 @@
+{
+ "chain": "myojo",
+ "product_id": "13090",
+ "name": "明星 チャルメラの逸品 大盛 ワンタン麺 芳醇しょうゆ",
+ "price_excl_tax": 252,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "101g（80g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881456883",
+ "nutrition": {
+  "kcal": 369.0,
+  "protein_g": 9.7,
+  "fat_g": 6.2,
+  "carbs_g": 68.6,
+  "salt_g": 7.0,
+  "other": {
+   "ビタミンB1": "0.43mg",
+   "ビタミンB2": "0.28mg",
+   "カルシウム": "124mg"
+  }
+ },
+ "nutrition_label": "1食（101g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "鶏肉",
+   "大豆",
+   "ごま"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/13090/",
+ "first_seen_at": "2026-12-30T07:20:15+09:00",
+ "detail_checked_at": "2026-12-30",
+ "category": "カップ麺(ビッグ)",
+ "origin_launch_date": "2024-04-01",
+ "renew_date": "2025-03-17",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-30",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-30",
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price_excl_tax": 252,
+   "price_label": null
+  }
+ ]
+}

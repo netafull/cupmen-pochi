@@ -1,0 +1,58 @@
+{
+ "chain": "myojo",
+ "product_id": "13525",
+ "name": "明星 一平ちゃん夜店の焼そば 醤油バター明太子味",
+ "price_excl_tax": 252,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "127g（100g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881454728",
+ "nutrition": {
+  "kcal": 566.0,
+  "protein_g": 11.0,
+  "fat_g": 25.2,
+  "carbs_g": 73.7,
+  "salt_g": 4.4,
+  "other": {
+   "ビタミンB1": "0.32mg",
+   "ビタミンB2": "0.34mg",
+   "カルシウム": "142mg"
+  }
+ },
+ "nutrition_label": "1食（127g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "豚肉",
+   "いか",
+   "さけ",
+   "さば",
+   "大豆"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/13525/",
+ "first_seen_at": "2026-12-30T07:20:15+09:00",
+ "detail_checked_at": "2026-12-30",
+ "category": "焼そば",
+ "origin_launch_date": "2013-02-04",
+ "renew_date": "2026-02-02",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-30",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-30",
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price_excl_tax": 252,
+   "price_label": null
+  }
+ ]
+}
