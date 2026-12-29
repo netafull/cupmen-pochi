@@ -1,0 +1,53 @@
+{
+ "chain": "sanyo",
+ "product_id": "10954",
+ "name": "サッポロ一番 塩カルビ味焼そば",
+ "price_excl_tax": 248,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "110g（90g）",
+ "net_label": "めん重量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4901734017554",
+ "nutrition": {
+  "kcal": 545.0,
+  "protein_g": 10.1,
+  "fat_g": 27.4,
+  "carbs_g": 64.6,
+  "salt_g": 3.3,
+  "other": {}
+ },
+ "nutrition_label": "1食（110g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "牛肉",
+   "ごま",
+   "大豆",
+   "鶏肉",
+   "豚肉"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.sanyofoods.co.jp/products/10954/",
+ "first_seen_at": "2026-12-29T12:16:31+09:00",
+ "detail_checked_at": "2026-12-29",
+ "origin_launch_month": "2001-02",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-29",
+ "category": null,
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-29",
+ "price_history": [
+  {
+   "date": "2026-12-29",
+   "price_excl_tax": 248,
+   "price_label": null
+  }
+ ]
+}

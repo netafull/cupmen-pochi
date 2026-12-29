@@ -1,0 +1,58 @@
+{
+ "chain": "sanyo",
+ "product_id": "11208",
+ "name": "サッポロ一番 旅麺 博多 高菜豚骨ラーメン",
+ "price_excl_tax": 134,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "70g（55g）",
+ "net_label": "めん重量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4901734057888",
+ "nutrition": {
+  "kcal": 308.0,
+  "protein_g": 6.2,
+  "fat_g": 13.6,
+  "carbs_g": 40.2,
+  "salt_g": 5.3,
+  "other": {
+   "食塩相当量(めん・かやく)": "1.2g",
+   "食塩相当量(スープ)": "4.1g",
+   "ビタミンB1": "0.32mg",
+   "ビタミンB2": "0.28mg",
+   "カルシウム": "196mg"
+  }
+ },
+ "nutrition_label": "1食（70g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "ごま",
+   "大豆",
+   "鶏肉",
+   "豚肉"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.sanyofoods.co.jp/products/11208/",
+ "first_seen_at": "2026-12-29T12:16:31+09:00",
+ "detail_checked_at": "2026-12-29",
+ "origin_launch_month": "2023-08",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-29",
+ "category": null,
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-29",
+ "price_history": [
+  {
+   "date": "2026-12-29",
+   "price_excl_tax": 134,
+   "price_label": null
+  }
+ ]
+}

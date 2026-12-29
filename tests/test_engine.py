@@ -166,7 +166,11 @@ class TestMyojo(unittest.TestCase):
             site = self.site(items)
             run_chain(crawl.crawl_myojo, site, DAY1)
             self.assertTrue(all("company=myojofoods" in u for u in site.calls if "/list" in u))
-            self.assertEqual(sorted(p["product_id"] for p in crawl.load_chain_products("myojo")), ["1", "2"])
+            # 新商品として記録するのは 1・2 だけ。発売日が古いカップ麺(4・5)は定番として記録する(2026-12-29から)。袋麺は記録しない
+            records = crawl.load_chain_products("myojo")
+            self.assertEqual(sorted(p["product_id"] for p in records if not crawl.is_regular_record(p)), ["1", "2"])
+            self.assertEqual(sorted(p["product_id"] for p in records if crawl.is_regular_record(p)), ["4", "5"])
+            self.assertIsNone(prod("myojo", "4")["launch_date"])
             self.assertEqual(prod("myojo", "1")["price_excl_tax"], 252)
             self.assertEqual(prod("myojo", "1")["sales_area"], "全国")
 
@@ -203,10 +207,14 @@ class TestSanyo(unittest.TestCase):
             self.assertEqual(p["launch_month"], "2026-11")
             self.assertIsNone(p["launch_date"])
             self.assertEqual(p["price_excl_tax"], 271)
-            self.assertEqual([x["product_id"] for x in crawl.load_chain_products("sanyo")], ["1"])
+            records = crawl.load_chain_products("sanyo")
+            self.assertEqual([x["product_id"] for x in records if not crawl.is_regular_record(x)], ["1"])
+            # 記録対象の月より前のカップ麺(3)は、新商品ではなく定番として記録し、除外の記録から外す(2026-12-29から)
+            self.assertEqual([x["product_id"] for x in records if crawl.is_regular_record(x)], ["3"])
+            self.assertIsNone(prod("sanyo", "3")["launch_month"])
+            self.assertEqual(prod("sanyo", "3")["origin_launch_month"], "2026-07")
             skipped = json.loads(crawl.SKIPPED_PATH.read_text(encoding="utf-8"))["sanyo"]
-            self.assertEqual({k: v["reason"] for k, v in skipped.items()},
-                             {"2": "not_cup", "3": "before_record_from"})
+            self.assertEqual({k: v["reason"] for k, v in skipped.items()}, {"2": "not_cup"})
             self.assertEqual(skipped["2"]["name"], "テスト みそ ５食パック")  # 除外した名前を残す
 
     def test_missing_launch_month_is_retried_not_skipped(self):

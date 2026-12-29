@@ -1,0 +1,58 @@
+{
+ "chain": "myojo",
+ "product_id": "13847",
+ "name": "明星 チャルメラ 焼肉のたれ辛味家 旨辛醤油焼そば",
+ "price_excl_tax": 252,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "108g（90g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881406932",
+ "nutrition": {
+  "kcal": 476.0,
+  "protein_g": 7.7,
+  "fat_g": 19.2,
+  "carbs_g": 68.1,
+  "salt_g": 5.2,
+  "other": {
+   "ビタミンB1": "0.31mg",
+   "ビタミンB2": "0.35mg",
+   "カルシウム": "133mg"
+  }
+ },
+ "nutrition_label": "1食（108g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "豚肉",
+   "鶏肉",
+   "大豆",
+   "ごま",
+   "りんご"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/13847/",
+ "first_seen_at": "2026-12-29T12:15:46+09:00",
+ "detail_checked_at": "2026-12-29",
+ "category": "焼そば",
+ "origin_launch_date": "2026-07-27",
+ "renew_date": null,
+ "limited_kind": "定番",
+ "regular_since": "2026-12-29",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-29",
+ "price_history": [
+  {
+   "date": "2026-12-29",
+   "price_excl_tax": 252,
+   "price_label": null
+  }
+ ]
+}

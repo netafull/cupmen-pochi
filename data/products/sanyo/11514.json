@@ -1,0 +1,58 @@
+{
+ "chain": "sanyo",
+ "product_id": "11514",
+ "name": "サッポロ一番 ポケモンヌードル しょうゆ味",
+ "price_excl_tax": 160,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "38g（30g）",
+ "net_label": "めん重量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4901734061960",
+ "nutrition": {
+  "kcal": 156.0,
+  "protein_g": 3.9,
+  "fat_g": 4.4,
+  "carbs_g": 25.1,
+  "salt_g": 2.5,
+  "other": {
+   "食塩相当量(めん・かやく)": "0.7g",
+   "食塩相当量(スープ)": "1.8g",
+   "ビタミンB1": "0.26mg",
+   "ビタミンB2": "0.31mg",
+   "カルシウム": "388mg"
+  }
+ },
+ "nutrition_label": "1食（38g）当たり",
+ "allergens": {
+  "contains": [
+   "えび",
+   "小麦",
+   "乳成分",
+   "いか",
+   "大豆",
+   "鶏肉",
+   "豚肉"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.sanyofoods.co.jp/products/11514/",
+ "first_seen_at": "2026-12-29T12:16:31+09:00",
+ "detail_checked_at": "2026-12-29",
+ "origin_launch_month": "1999-07",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-29",
+ "category": null,
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-29",
+ "price_history": [
+  {
+   "date": "2026-12-29",
+   "price_excl_tax": 160,
+   "price_label": null
+  }
+ ]
+}

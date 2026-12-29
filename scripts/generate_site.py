@@ -214,6 +214,17 @@ def sort_date(item: dict) -> str:
     return (item.get("first_seen_at") or "")[:10]
 
 
+def is_regular(item: dict) -> bool:
+    """定番として記録した商品か(2026-12-29から)。新商品の記録には limited_kind が無い。"""
+    return item.get("limited_kind") == "定番"
+
+
+def in_new_lists(item: dict) -> bool:
+    """トップ・発売月アーカイブ・会社別の新商品の一覧に載せるか。定番は載せない。ただし新商品として記録したあと
+    定番に切り替わった品(発売日を持っている)は、新商品だった事実として載せ続ける。"""
+    return not is_regular(item) or item.get("limited_kind_before_regular") == "新商品"
+
+
 def fmt_date(iso: str | None) -> str:
     """2026-11-09 → 2026年11月9日"""
     m = re.match(r"^(\d{4})-(\d{2})-(\d{2})$", iso or "")
@@ -229,7 +240,14 @@ def launch_text(item: dict) -> str:
     return f"{int(m.group(1))}年{int(m.group(2))}月" if m else ""
 
 
+def month_text(ym: str | None) -> str:
+    m = re.match(r"^(\d{4})-(\d{2})$", ym or "")
+    return f"{int(m.group(1))}年{int(m.group(2))}月" if m else ""
+
+
 def start_month(item: dict) -> str | None:
+    if not in_new_lists(item):
+        return None   # 定番は発売月アーカイブに入れない
     d = sort_date(item)
     return d[:7] if re.match(r"^\d{4}-\d{2}", d or "") else None
 
@@ -276,6 +294,9 @@ def render_card(item: dict, rank: int | None = None) -> str:
     kcal_html = f'<span class="kcal">{kcal:g}kcal</span>' if kcal is not None else ""
     review_html = '<div class="review-badge">レビューあり</div>' if item_reviews(item) else ""
     launch = launch_text(item)
+    meta = (launch + "発売") if launch else ("定番" if is_regular(item) else "")
+    if is_regular(item) and item.get("on_list") is False:
+        meta += "・公式の掲載終了"
     rank_html = f'<div class="rank-no">{rank}位</div>\n  ' if rank else ""
     return f"""<a class="item" href="/{esc(item_url(item))}" data-kcal="{kcal if kcal is not None else ''}"
    data-date="{esc(sort_date(item))}" data-chain="{esc(item['chain'])}">
@@ -283,7 +304,7 @@ def render_card(item: dict, rank: int | None = None) -> str:
   {rank_html}<div class="badge">{esc(chain_name)}</div>
   <div class="t">{esc(item['name'])}</div>
   <div class="price">{esc(fmt_price(item))}{kcal_html}</div>
-  <div class="meta">{esc(launch + '発売') if launch else ''}</div>
+  <div class="meta">{esc(meta)}</div>
   {review_html}
 </a>"""
 
@@ -420,6 +441,12 @@ footer { max-width: 980px; margin: 0 auto; padding: 16px; color: var(--muted); f
 .ad-slot:has(ins[data-ad-status="unfilled"]) { display: none; }
 /* カード一覧(.grid)の中に差し込まれる枠は、カード1枚ぶんのマス(列幅)を使う */
 .grid > .ad-slot { max-width: none; margin: 0; }
+/* 定番(2026-12-29から。会社別ページの末尾の節・商品ページの価格の記録) */
+.regular-menu { margin-top: 28px; }
+.regular-menu h2 { font-size: 17px; margin: 0 0 6px; }
+.regular-menu .lead { color: var(--muted); font-size: 13px; margin-bottom: 4px; }
+.regular-menu h3 { font-size: 15px; margin: 18px 0 8px; padding-left: 8px; border-left: 4px solid var(--line); }
+.detail table.price-history { max-width: 420px; margin-bottom: 4px; }
 """
 
 
@@ -801,7 +828,7 @@ def build_search_index(items: list[dict]) -> list[dict]:
             "u": "/" + item_url(it),
             "c": it["chain"],
             "cn": CHAIN_NAME.get(it["chain"], it["chain"]),
-            "d": (launch_text(it) + "発売") if launch_text(it) else "",
+            "d": (launch_text(it) + "発売") if launch_text(it) else ("定番" if is_regular(it) else ""),
         }
         for it in ordered
     ]
@@ -820,23 +847,45 @@ def filter_bar() -> str:
 def render_grid_page(title: str, description: str, items: list[dict], canonical: str,
                      review_chain: str | None = None, empty_text: str = "商品がありません。",
                      seo_title: str | None = None, extra_head: str = "",
-                     crumbs: list[tuple[str, str]] | None = None) -> str:
-    """title は見出し(h2)に使う。seo_title を渡すと <title> だけをそちらにする。"""
+                     crumbs: list[tuple[str, str]] | None = None, after_body: str = "") -> str:
+    """title は見出し(h2)に使う。seo_title を渡すと <title> だけをそちらにする。
+    after_body: 一覧の後ろに足す節(会社別ページの定番。並び替え・絞り込みの対象にしない)。"""
+    after = (after_body + "\n") if after_body else ""   # 無いときは従来の出力と完全に一致させる
     head_title = seo_title or title
     # crumbs: パンくずの trail（JSON-LD と同じもの）。渡すと見えるパンくずをタイトルの下に出す
     nav = breadcrumb_nav(crumbs) if crumbs else ""
     navline = (nav + "\n") if nav else ""   # パンくずが無いページでは空白行も出さない（従来の出力と完全一致させる）
     reviews_section = render_review_cards("ネタフルの最新レビュー", latest_reviews(review_chain, 5))
     if not items:
-        body = f"<h1 class=\"page-title\">{esc(title)}</h1>{nav}<p class='empty'>{esc(empty_text)}</p>\n{reviews_section}"
+        body = f"<h1 class=\"page-title\">{esc(title)}</h1>{nav}<p class='empty'>{esc(empty_text)}</p>\n{after}{reviews_section}"
         return page_shell(head_title, description, body, canonical, extra_head=extra_head)
     body = f"""<h1 class="page-title">{esc(title)} (<span id="item-count">{len(items)}</span>件)</h1>
 {navline}{filter_bar()}
 {render_flat(items)}
 {render_ad_template()}
 {SORT_JS}
-{reviews_section}"""
+{after}{reviews_section}"""
     return page_shell(head_title, description, body, canonical, extra_head=extra_head, header_ad=True)
+
+
+def render_regular_section(items: list[dict]) -> str:
+    """会社別ページの末尾の「定番（N品）」。カテゴリ(明星の公式の分類。無い会社は「カップ麺」)ごとに名前順。
+    公式の一覧から消えた定番は各カテゴリの後ろに並べる。"""
+    if not items:
+        return ""
+    groups: dict[str, list[dict]] = {}
+    for it in items:
+        groups.setdefault(it.get("category") or "カップ麺", []).append(it)
+    parts = []
+    for name in sorted(groups):
+        group = sorted(groups[name], key=lambda it: (it.get("on_list") is False, nfkc(it.get("name")),
+                                                      str(it["product_id"])))
+        parts.append(f'<h3>{esc(name)}（{len(group)}品）</h3>\n<div class="grid">\n'
+                     + "\n".join(render_card(it) for it in group) + "\n</div>")
+    return (f'<section class="regular-menu" id="regular">\n<h2>定番（{len(items)}品）</h2>\n'
+            '<p class="lead">新商品として記録していない、公式サイトの商品一覧にあるカップ麺です。'
+            '記録を始めた日から、価格の変わった日と公式サイトへの掲載を残しています。</p>\n'
+            + "\n".join(parts) + "\n</section>")
 
 
 def render_about() -> str:
@@ -984,8 +1033,16 @@ def archive_month_breadcrumb_ld(month: str) -> str:
                           (f"{month_label(month)}に発売", site_url + f"archive/{month}/")])
 
 
-def company_seo(chain_name: str, items: list[dict]) -> tuple[str, str]:
-    """会社別ページの <title>(サイト名の前の部分)と description。件数と新しい商品名は実データから組み立てる。"""
+def company_seo(chain_name: str, items: list[dict], n_regular: int = 0) -> tuple[str, str]:
+    """会社別ページの <title>(サイト名の前の部分)と description。件数と新しい商品名は実データから組み立てる。
+    n_regular: 定番の件数。1件以上なら description の末尾に足す(0なら従来と同じ文)。"""
+    title, desc = _company_seo(chain_name, items)
+    if n_regular:
+        desc += f"定番{n_regular}品の価格の記録も掲載。"
+    return title, desc
+
+
+def _company_seo(chain_name: str, items: list[dict]) -> tuple[str, str]:
     title = f"{chain_name}のカップ麺の新商品一覧（発売日順）"
     if not items:
         return title, f"{chain_name}のカップ麺の新商品の一覧。発売日・価格・カロリーの記録"
@@ -1115,7 +1172,10 @@ def seo_title(item: dict, note: str = "") -> str:
     """note は同じ名前の商品と区別する補足(同名がなければ空)。「」の直後に全角かっこで入れる。"""
     chain_name = CHAIN_NAME.get(item["chain"], item["chain"])
     nut = item.get("nutrition") or {}
-    facts = "発売日・カロリー・価格" if nut.get("kcal") is not None else "発売日・価格・内容量"
+    if is_regular(item) and not item.get("launch_date"):
+        facts = "価格・カロリー" if nut.get("kcal") is not None else "価格・内容量"
+    else:
+        facts = "発売日・カロリー・価格" if nut.get("kcal") is not None else "発売日・価格・内容量"
     suffix = f"（{note}）" if note else ""
     return f"{chain_name}「{item['name']}」{suffix}の{facts}"
 
@@ -1127,6 +1187,8 @@ def seo_description(item: dict, note: str = "") -> str:
     bits = [f"{chain_name}のカップ麺「{item['name']}」{suffix}"]
     if launch_text(item):
         bits.append(f"{launch_text(item)}発売")
+    elif is_regular(item):
+        bits.append("定番")
     if nut.get("kcal") is not None:
         bits.append(f"{nut['kcal']:g}kcal")
     price = fmt_price(item)
@@ -1142,6 +1204,13 @@ def render_notes(item: dict) -> str:
         notes.append("発売日は月までしか公表されていないため、月で表示しています。")
     if item.get("ec_only"):
         notes.append("公式オンラインショップ限定の商品です。")
+    if is_regular(item):
+        since = fmt_date(item.get("regular_since"))
+        notes.append(f"定番として記録しています。記録を始めた日（{since}）から、毎日の巡回で公式サイトの商品一覧への"
+                     "掲載と価格を確認しています。記録を始めた日は発売日ではありません。")
+        if item.get("on_list") is False:
+            notes.append("掲載終了は、公式サイトの商品一覧から消えたことを2回続けて確認した日です。"
+                         "店頭ではまだ販売していることもあります。")
     return "".join(f"<p class='note'>{n}</p>" for n in notes)
 
 
@@ -1163,6 +1232,20 @@ def render_facts(item: dict) -> str:
     rows = []
     if launch_text(item):
         rows.append(("発売日" if item.get("launch_date") else "発売月", launch_text(item)))
+    if is_regular(item):
+        # 公式の一覧・詳細に出ている発売日(明星)・発売月(サンヨー)は事実として出す(リニューアル日も)
+        if fmt_date(item.get("origin_launch_date")) and not item.get("launch_date"):
+            rows.append(("発売日（公式の表記）", fmt_date(item["origin_launch_date"])))
+        elif month_text(item.get("origin_launch_month")) and not item.get("launch_month"):
+            rows.append(("発売月（公式の表記）", month_text(item["origin_launch_month"])))
+        if fmt_date(item.get("renew_date")):
+            rows.append(("リニューアル日（公式の表記）", fmt_date(item["renew_date"])))
+        if fmt_date(item.get("regular_since")):
+            rows.append(("定番として記録", fmt_date(item["regular_since"]) + "から"))
+        if item.get("on_list") is False and fmt_date(item.get("off_list_on")):
+            rows.append(("公式サイトの掲載", fmt_date(item["off_list_on"]) + "に掲載終了を確認"))
+        elif fmt_date(item.get("list_checked_at")):
+            rows.append(("公式サイトの掲載", "掲載中（" + fmt_date(item["list_checked_at"]) + "確認）"))
     if item.get("sales_area"):
         rows.append(("発売地域", item["sales_area"]))
     if fmt_net(item):
@@ -1173,6 +1256,32 @@ def render_facts(item: dict) -> str:
         return ""
     trs = "".join(f"<tr><th>{esc(k)}</th><td>{esc(v)}</td></tr>" for k, v in rows)
     return f"<table class='facts'>{trs}</table>"
+
+
+def render_price_history(item: dict) -> str:
+    """定番の価格の記録。値が2つ以上あるときだけ表にする(1つなら上の価格と同じなので出さない)。"""
+    hist = item.get("price_history") or []
+    if len(hist) < 2:
+        return ""
+    trs = "".join(f"<tr><th>{esc(fmt_date(h.get('date')))}</th><td>{esc(fmt_price(h))}</td></tr>"
+                  for h in reversed(hist) if fmt_date(h.get("date")))
+    return ("<h2>価格の記録</h2>\n<p class='note'>確認した日と、その日の希望小売価格（税別）です。</p>\n"
+            f"<table class='price-history'>{trs}</table>")
+
+
+def render_renewal_links(item: dict, all_items: list[dict]) -> str:
+    """同じ名前でIDが変わった商品(リニューアル)へのリンク。相手の記録があるときだけ。"""
+    by_id = {(o["chain"], str(o.get("product_id"))): o for o in all_items}
+    lines = []
+    for key, label in (("renewal_of", "リニューアル前の記録"), ("renewed_to", "リニューアル後の記録")):
+        o = by_id.get((item["chain"], str(item.get(key) or "")))
+        if o is not None:
+            meta = "・".join(x for x in (_disambig_launch(o), "定番" if is_regular(o) else "", fmt_price(o)) if x)
+            lines.append(f'<li>{esc(label)}：<a href="/{esc(item_url(o))}">{esc(o["name"])}</a>'
+                         + (f'<span class="rel-meta">{esc(meta)}</span>' if meta else "") + "</li>")
+    if not lines:
+        return ""
+    return "<h2>リニューアル</h2>\n<ul class=\"rel-list\">\n" + "\n".join(lines) + "\n</ul>"
 
 
 def name_key(item: dict) -> str:
@@ -1240,8 +1349,16 @@ def related_items(item: dict, all_items: list[dict], limit: int = RELATED_ITEMS_
     日付が離れた商品の選び方は、新商品が増えても変わらない。"""
     own = _ordinal(item)
     key = name_key(item)
+    # 新商品のページは新商品の中から選ぶ(定番を入れても従来と同じ結果)。定番のページは同じ会社の定番から、
+    # 同じカテゴリ→名前の順に選ぶ(定番には発売日が無く「同じ時期」が意味を持たないため)
+    if not in_new_lists(item):
+        pool = [o for o in all_items if is_regular(o) and o["chain"] == item["chain"]
+                and o.get("product_id") != item.get("product_id") and name_key(o) != key]
+        pool.sort(key=lambda o: (o.get("category") != item.get("category"), o.get("on_list") is False,
+                                 nfkc(o.get("name")), str(o.get("product_id"))))
+        return pool[:limit]
     pool = [o for o in all_items
-            if o["chain"] == item["chain"] and o.get("product_id") != item.get("product_id")
+            if in_new_lists(o) and o["chain"] == item["chain"] and o.get("product_id") != item.get("product_id")
             and name_key(o) != key]
 
     def rank(o: dict):
@@ -1265,6 +1382,8 @@ def render_related_items(item: dict, all_items: list[dict]) -> str:
                                      f"{kcal:g}kcal" if kcal is not None else "") if x)
         lis.append(f'<li><a href="/{esc(item_url(o))}">{esc(o["name"])}</a>'
                    + (f'<span class="rel-meta">{esc(meta)}</span>' if meta else "") + "</li>")
+    if not in_new_lists(item):
+        return f"<h2>{esc(chain_name)}の定番</h2>\n<ul class=\"rel-list\">\n{chr(10).join(lis)}\n</ul>"
     return f"<h2>同じ時期の{esc(chain_name)}のカップ麺</h2>\n<ul class=\"rel-list\">\n{chr(10).join(lis)}\n</ul>"
 
 
@@ -1293,6 +1412,11 @@ def breadcrumb_nav(trail: list[tuple[str, str]]) -> str:
     if trail:
         parts.append(f'<span aria-current="page">{esc(trail[-1][0])}</span>')
     return '<nav class="crumbs" aria-label="パンくずリスト">' + " &gt; ".join(parts) + "</nav>"
+
+
+def _line(html: str) -> str:
+    """空でなければ改行を付けて返す(空の節で空行を出さない=定番でない商品ページの出力を従来と一致させる)。"""
+    return (html + "\n") if html else ""
 
 
 def render_item_page(item: dict, all_items: list[dict] | None = None) -> str:
@@ -1343,6 +1467,10 @@ def render_item_page(item: dict, all_items: list[dict] | None = None) -> str:
     notes = render_notes(item)
     notes_html = f"<h2>補足</h2>\n{notes}" if notes else ""
     tags = "<div class='tags'><span>生産終了</span></div>" if item.get("discontinued") else ""
+    if is_regular(item):
+        tag_text = "定番" + ("・公式の掲載終了" if item.get("on_list") is False else "")
+        tags = tags.replace("</div>", f"<span>{tag_text}</span></div>") if tags else \
+            f"<div class='tags'><span>{esc(tag_text)}</span></div>"
     body = f"""<nav class="crumbs"><a href="/">トップ</a> &gt; <a href="/companies/{esc(item['chain'])}/">{esc(chain_name)}</a></nav>
 <div class="detail">
 <div class="chain-badge" style="background:var(--{esc(item['chain'])})">{esc(chain_name)}</div>
@@ -1351,12 +1479,12 @@ def render_item_page(item: dict, all_items: list[dict] | None = None) -> str:
 <p class="price">{price_html}</p>
 {render_facts(item)}
 {render_sources(item)}
-{nutrition_html}
+{_line(render_price_history(item))}{nutrition_html}
 {allergen_html}
 {mid_ad}
 {reviews_html}
 {related_html}
-{render_same_name(item, others, note_of)}
+{_line(render_renewal_links(item, all_items))}{render_same_name(item, others, note_of)}
 {render_related_items(item, all_items)}
 {notes_html}
 {bottom_ad}
@@ -1429,12 +1557,16 @@ def generate_sitemap(items: list[dict], months: list[str]) -> str:
 
 
 def main() -> int:
-    items = load_all_products()
+    # 定番(2026-12-29から)は、トップ・発売月アーカイブ・会社別の新商品の一覧には混ぜない。
+    # 会社別ページの末尾の「定番」の節・商品ページ・検索・サイトマップ・ランキングに出す
+    all_items = load_all_products()
+    items = [it for it in all_items if in_new_lists(it)]
+    regular_items = [it for it in all_items if is_regular(it)]
     DOCS.mkdir(parents=True, exist_ok=True)
 
     # アクセスランキング。0件なら欄もページもリンクも出さない(前回のページが残っていれば消す)。
     # 対象は商品ページが実在する商品
-    ranking_entries, ranking_period = build_ranking(items)
+    ranking_entries, ranking_period = build_ranking(all_items)
     set_ranking(ranking_entries, ranking_period)
     if RANKING:
         (DOCS / "ranking").mkdir(parents=True, exist_ok=True)
@@ -1470,7 +1602,8 @@ def main() -> int:
         cdir = DOCS / "companies" / c["slug"]
         cdir.mkdir(parents=True, exist_ok=True)
         company_items = [it for it in items if it["chain"] == c["slug"]]
-        seo_t, seo_d = company_seo(c["name"], company_items)
+        company_regular = [it for it in regular_items if it["chain"] == c["slug"]]
+        seo_t, seo_d = company_seo(c["name"], company_items, len(company_regular))
         site_url = CONFIG.get("site_url", "")
         page = render_grid_page(
             f"{c['name']}のカップ麺の新商品", seo_d, company_items,
@@ -1479,23 +1612,24 @@ def main() -> int:
             seo_title=seo_t,
             extra_head=breadcrumb_ld([(CONFIG["site_title"], site_url), (c["name"], site_url + f"companies/{c['slug']}/")]),
             crumbs=[(CONFIG["site_title"], site_url), (c["name"], site_url + f"companies/{c['slug']}/")],
+            after_body=render_regular_section(company_regular),
         )
         (cdir / "index.html").write_text(page, encoding="utf-8")
 
     (DOCS / "items").mkdir(parents=True, exist_ok=True)
-    for it in items:
-        (DOCS / item_url(it)).write_text(render_item_page(it, items), encoding="utf-8")
+    for it in all_items:
+        (DOCS / item_url(it)).write_text(render_item_page(it, all_items), encoding="utf-8")
 
     # 不要になった旧itemページ(オーファン)を掃除する
-    valid_item_files = {(DOCS / item_url(it)).name for it in items}
+    valid_item_files = {(DOCS / item_url(it)).name for it in all_items}
     stale_items = 0
     for f in (DOCS / "items").glob("*.html"):
         if f.name not in valid_item_files:
             f.unlink()
             stale_items += 1
 
-    atomic_write_json(DOCS / "search-index.json", build_search_index(items))
-    (DOCS / "sitemap.xml").write_text(generate_sitemap(items, months), encoding="utf-8")
+    atomic_write_json(DOCS / "search-index.json", build_search_index(all_items))
+    (DOCS / "sitemap.xml").write_text(generate_sitemap(all_items, months), encoding="utf-8")
     (DOCS / "robots.txt").write_text(generate_robots(), encoding="utf-8")
     (DOCS / "CNAME").write_text(
         CONFIG.get("site_url", "").replace("https://", "").strip("/") + "\n", encoding="utf-8"
@@ -1504,7 +1638,7 @@ def main() -> int:
 
     print(
         f"generated: index.html, {len(months)} archive months, {len(CHAINS)} company pages, "
-        f"{len(items)} item pages, sitemap.xml, search-index.json"
+        f"{len(all_items)} item pages (定番{len(regular_items)}), sitemap.xml, search-index.json"
         + (f" / removed {stale_items} stale item pages" if stale_items else "")
         + (f" / removed {stale_months} stale archive dirs" if stale_months else "")
     )
