@@ -1,0 +1,60 @@
+{
+ "chain": "myojo",
+ "product_id": "13845",
+ "name": "明星 東京デザイン専門学校コラボ 今日もおつ豆さま えだ豆味焼そば",
+ "price_excl_tax": 328,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "151g（130g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881405782",
+ "nutrition": {
+  "kcal": 720.0,
+  "protein_g": 14.9,
+  "fat_g": 32.8,
+  "carbs_g": 91.2,
+  "salt_g": 6.7,
+  "other": {
+   "ビタミンB1": "0.29mg",
+   "ビタミンB2": "0.29mg",
+   "カルシウム": "181mg"
+  }
+ },
+ "nutrition_label": "1食（151g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "さば",
+   "大豆",
+   "ごま",
+   "りんご",
+   "ゼラチン"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/13845/",
+ "first_seen_at": "2026-12-29T12:15:46+09:00",
+ "detail_checked_at": "2026-12-29",
+ "category": "焼そば",
+ "origin_launch_date": "2026-07-20",
+ "renew_date": null,
+ "limited_kind": "定番",
+ "regular_since": "2026-12-29",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-29",
+ "price_history": [
+  {
+   "date": "2026-12-29",
+   "price_excl_tax": 328,
+   "price_label": null
+  }
+ ]
+}

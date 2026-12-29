@@ -1,0 +1,58 @@
+{
+ "chain": "sanyo",
+ "product_id": "10962",
+ "name": "サッポロ一番 オタフクお好みソース味焼そば",
+ "price_excl_tax": 248,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "123g（90g）",
+ "net_label": "めん重量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4901734057598",
+ "nutrition": {
+  "kcal": 518.0,
+  "protein_g": 7.8,
+  "fat_g": 20.7,
+  "carbs_g": 75.0,
+  "salt_g": 3.5,
+  "other": {
+   "ビタミンB1": "0.52mg",
+   "ビタミンB2": "0.46mg"
+  }
+ },
+ "nutrition_label": "1食（123g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "ごま",
+   "さば",
+   "大豆",
+   "鶏肉",
+   "豚肉",
+   "もも",
+   "りんご"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.sanyofoods.co.jp/products/10962/",
+ "first_seen_at": "2026-12-29T12:16:31+09:00",
+ "detail_checked_at": "2026-12-29",
+ "origin_launch_month": "1999-05",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-29",
+ "category": null,
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-29",
+ "price_history": [
+  {
+   "date": "2026-12-29",
+   "price_excl_tax": 248,
+   "price_label": null
+  }
+ ]
+}

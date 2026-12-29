@@ -154,145 +154,64 @@
    "name": null,
    "reason": "before_record_from"
   },
-  "10947": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "10954": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "10962": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
   "11194": {
    "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
+   "name": "サッポロ一番 旅麺 喜多方 醤油ラーメン ５食パック",
+   "reason": "before_record_from",
+   "regular_checked": "not_cup"
   },
   "11197": {
    "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
+   "name": "サッポロ一番 旅麺 札幌 味噌ラーメン ５食パック",
+   "reason": "before_record_from",
+   "regular_checked": "not_cup"
   },
   "11199": {
    "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "11204": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "11206": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "11208": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "11370": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "11371": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "11373": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
+   "name": "サッポロ一番 旅麺 博多 豚骨ラーメン ５食パック",
+   "reason": "before_record_from",
+   "regular_checked": "not_cup"
   },
   "11408": {
    "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
+   "name": "サッポロ一番 減塩 みそラーメン 3食パック",
+   "reason": "before_record_from",
+   "regular_checked": "not_cup"
   },
   "11409": {
    "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
+   "name": "サッポロ一番 減塩 塩らーめん 3食パック",
+   "reason": "before_record_from",
+   "regular_checked": "not_cup"
   },
   "11413": {
    "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "11414": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "11415": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "11418": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "11419": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
+   "name": "サッポロ一番 極辛 味噌旨タンメン ３食パック",
+   "reason": "before_record_from",
+   "regular_checked": "not_cup"
   },
   "11420": {
    "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "11421": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "11422": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "11423": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
+   "name": "サッポロ一番 名店の味 天下一品 京都濃厚鶏白湯 袋麺 天下一品55周年パッケージ",
+   "reason": "before_record_from",
+   "regular_checked": "not_cup"
   },
   "11426": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
+   "date": "2026-12-29",
+   "name": "サッポロ一番 のせよう！ サッポロ一番 旨辛担々麺の具",
+   "reason": "before_record_from",
+   "regular_checked": "no_noodle_weight"
   },
   "11427": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
+   "date": "2026-12-29",
+   "name": "サッポロ一番 のせよう！ サッポロ一番 五目あんかけ麺の具",
+   "reason": "before_record_from",
+   "regular_checked": "no_noodle_weight"
   },
   "11506": {
    "date": "2026-11-05",
    "name": null,
    "reason": "not_cup"
-  },
-  "11514": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
-  },
-  "11515": {
-   "date": "2026-11-05",
-   "name": null,
-   "reason": "before_record_from"
   },
   "11581": {
    "date": "2026-11-09",

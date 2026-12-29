@@ -1,0 +1,59 @@
+{
+ "chain": "myojo",
+ "product_id": "13976",
+ "name": "明星 別格麺神 横浜家系豚骨醤油",
+ "price_excl_tax": 336,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "118g（73g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881458535",
+ "nutrition": {
+  "kcal": 471.0,
+  "protein_g": 9.9,
+  "fat_g": 17.9,
+  "carbs_g": 67.6,
+  "salt_g": 8.0,
+  "other": {
+   "ビタミンB1": "0.30mg",
+   "ビタミンB2": "0.31mg",
+   "カルシウム": "212mg"
+  }
+ },
+ "nutrition_label": "1食（118g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "鶏肉",
+   "大豆",
+   "ごま",
+   "ゼラチン"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/13976/",
+ "first_seen_at": "2026-12-29T12:15:46+09:00",
+ "detail_checked_at": "2026-12-29",
+ "category": "カップ麺",
+ "origin_launch_date": "2024-09-09",
+ "renew_date": "2026-09-07",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-29",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-29",
+ "price_history": [
+  {
+   "date": "2026-12-29",
+   "price_excl_tax": 336,
+   "price_label": null
+  }
+ ]
+}

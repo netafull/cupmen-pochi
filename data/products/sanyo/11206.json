@@ -1,0 +1,58 @@
+{
+ "chain": "sanyo",
+ "product_id": "11206",
+ "name": "サッポロ一番 旅麺 札幌 味噌ラーメン",
+ "price_excl_tax": 134,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "76g（60g）",
+ "net_label": "めん重量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4901734057864",
+ "nutrition": {
+  "kcal": 314.0,
+  "protein_g": 6.7,
+  "fat_g": 10.8,
+  "carbs_g": 47.6,
+  "salt_g": 5.8,
+  "other": {
+   "食塩相当量(めん・かやく)": "1.4g",
+   "食塩相当量(スープ)": "4.4g",
+   "ビタミンB1": "0.64mg",
+   "ビタミンB2": "0.31mg",
+   "カルシウム": "138mg"
+  }
+ },
+ "nutrition_label": "1食（76g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "ごま",
+   "大豆",
+   "鶏肉",
+   "豚肉"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.sanyofoods.co.jp/products/11206/",
+ "first_seen_at": "2026-12-29T12:16:31+09:00",
+ "detail_checked_at": "2026-12-29",
+ "origin_launch_month": "2008-10",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-29",
+ "category": null,
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-29",
+ "price_history": [
+  {
+   "date": "2026-12-29",
+   "price_excl_tax": 134,
+   "price_label": null
+  }
+ ]
+}

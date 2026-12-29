@@ -1,0 +1,58 @@
+{
+ "chain": "myojo",
+ "product_id": "13987",
+ "name": "明星 評判屋 ソース焼そば",
+ "price_excl_tax": null,
+ "price_label": "オープンプライス",
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "112g（90g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881433730",
+ "nutrition": {
+  "kcal": 501.0,
+  "protein_g": 9.6,
+  "fat_g": 21.1,
+  "carbs_g": 68.2,
+  "salt_g": 2.2,
+  "other": {
+   "ビタミンB1": "0.37mg",
+   "ビタミンB2": "0.35mg",
+   "カルシウム": "132mg",
+   "カリウム": "397mg"
+  }
+ },
+ "nutrition_label": "1食（112g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "乳成分",
+   "豚肉",
+   "鶏肉",
+   "牛肉",
+   "大豆",
+   "りんご"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/13987/",
+ "first_seen_at": "2026-12-29T12:15:46+09:00",
+ "detail_checked_at": "2026-12-29",
+ "category": "焼そば",
+ "origin_launch_date": "2009-01-19",
+ "renew_date": "2026-09-14",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-29",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-29",
+ "price_history": [
+  {
+   "date": "2026-12-29",
+   "price_excl_tax": null,
+   "price_label": "オープンプライス"
+  }
+ ]
+}

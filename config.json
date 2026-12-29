@@ -71,6 +71,16 @@
   "sanyo": 50,
   "acecook": 50
  },
+ "record_regular": true,
+ "regular_chains": [
+  "myojo",
+  "sanyo"
+ ],
+ "regular_max_new_per_run": 20,
+ "regular_offlist_max_per_run": 10,
+ "regular_switch_after_days": 365,
+ "regular_switch_max_per_run": 10,
+ "regular_recheck_max_per_run": 3,
  "recheck_days": 30,
  "recheck_max_per_run": 3,
  "list_drop_min_prev": {

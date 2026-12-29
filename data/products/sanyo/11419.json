@@ -1,0 +1,55 @@
+{
+ "chain": "sanyo",
+ "product_id": "11419",
+ "name": "サッポロ一番 名店の味 天下一品 京都濃厚鶏白湯 大口径 天下一品55周年パッケージ",
+ "price_excl_tax": 363,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "135g（77g）",
+ "net_label": "めん重量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4901734051268",
+ "nutrition": {
+  "kcal": 486.0,
+  "protein_g": 15.2,
+  "fat_g": 16.0,
+  "carbs_g": 70.2,
+  "salt_g": 8.4,
+  "other": {
+   "食塩相当量(めん・かやく)": "3.5g",
+   "食塩相当量(スープ)": "4.9g"
+  }
+ },
+ "nutrition_label": "1食（135g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "大豆",
+   "鶏肉",
+   "豚肉",
+   "ゼラチン"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.sanyofoods.co.jp/products/11419/",
+ "first_seen_at": "2026-12-29T12:16:31+09:00",
+ "detail_checked_at": "2026-12-29",
+ "origin_launch_month": "2021-09",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-29",
+ "category": null,
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-29",
+ "price_history": [
+  {
+   "date": "2026-12-29",
+   "price_excl_tax": 363,
+   "price_label": null
+  }
+ ]
+}

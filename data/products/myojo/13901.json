@@ -1,0 +1,61 @@
+{
+ "chain": "myojo",
+ "product_id": "13901",
+ "name": "明星 一杯満足 シーフード味ヌードル",
+ "price_excl_tax": 143,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "61g（50g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881411578",
+ "nutrition": {
+  "kcal": 262.0,
+  "protein_g": 7.1,
+  "fat_g": 8.7,
+  "carbs_g": 38.9,
+  "salt_g": 4.4,
+  "other": {
+   "ビタミンB1": "0.66mg",
+   "ビタミンB2": "0.24mg",
+   "カルシウム": "99mg"
+  }
+ },
+ "nutrition_label": "1食（61g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "かに",
+   "豚肉",
+   "鶏肉",
+   "いか",
+   "大豆",
+   "ごま",
+   "ゼラチン"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/13901/",
+ "first_seen_at": "2026-12-29T12:15:46+09:00",
+ "detail_checked_at": "2026-12-29",
+ "category": "カップ麺",
+ "origin_launch_date": "2023-09-25",
+ "renew_date": "2026-08-03",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-29",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-29",
+ "price_history": [
+  {
+   "date": "2026-12-29",
+   "price_excl_tax": 143,
+   "price_label": null
+  }
+ ]
+}

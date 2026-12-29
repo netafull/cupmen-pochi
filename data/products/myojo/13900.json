@@ -1,0 +1,58 @@
+{
+ "chain": "myojo",
+ "product_id": "13900",
+ "name": "明星 一杯満足 しょうゆ味ヌードル",
+ "price_excl_tax": 143,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "62g（50g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881459372",
+ "nutrition": {
+  "kcal": 270.0,
+  "protein_g": 7.7,
+  "fat_g": 9.9,
+  "carbs_g": 37.5,
+  "salt_g": 4.4,
+  "other": {
+   "ビタミンB1": "1.10mg",
+   "ビタミンB2": "0.25mg",
+   "カルシウム": "81mg"
+  }
+ },
+ "nutrition_label": "1食（62g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "鶏肉",
+   "牛肉",
+   "大豆"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/13900/",
+ "first_seen_at": "2026-12-29T12:15:46+09:00",
+ "detail_checked_at": "2026-12-29",
+ "category": "カップ麺",
+ "origin_launch_date": "2023-09-25",
+ "renew_date": "2026-08-03",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-29",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-29",
+ "price_history": [
+  {
+   "date": "2026-12-29",
+   "price_excl_tax": 143,
+   "price_label": null
+  }
+ ]
+}
