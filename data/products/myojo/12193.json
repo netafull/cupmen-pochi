@@ -1,0 +1,60 @@
+{
+ "chain": "myojo",
+ "product_id": "12193",
+ "name": "明星 大砲ラーメン 昔ラーメン こってりとんこつ味",
+ "price_excl_tax": 372,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "128g（65g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881412742",
+ "nutrition": {
+  "kcal": 603.0,
+  "protein_g": 11.2,
+  "fat_g": 34.1,
+  "carbs_g": 62.9,
+  "salt_g": 7.8,
+  "other": {
+   "ビタミンB1": "0.15mg",
+   "ビタミンB2": "0.24mg",
+   "カルシウム": "251mg"
+  }
+ },
+ "nutrition_label": "1食（128g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "鶏肉",
+   "いか",
+   "大豆",
+   "ごま",
+   "ゼラチン"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/12193/",
+ "first_seen_at": "2026-12-31T07:20:16+09:00",
+ "detail_checked_at": "2026-12-31",
+ "category": "カップ麺",
+ "origin_launch_date": "2006-08-21",
+ "renew_date": "2023-10-09",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-31",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-31",
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": 372,
+   "price_label": null
+  }
+ ]
+}

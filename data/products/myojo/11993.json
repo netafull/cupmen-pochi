@@ -1,0 +1,57 @@
+{
+ "chain": "myojo",
+ "product_id": "11993",
+ "name": "明星 すうどんでっせ",
+ "price_excl_tax": 143,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "67g（60g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881454384",
+ "nutrition": {
+  "kcal": 308.0,
+  "protein_g": 5.2,
+  "fat_g": 13.0,
+  "carbs_g": 42.5,
+  "salt_g": 4.6,
+  "other": {
+   "ビタミンB1": "0.16mg",
+   "ビタミンB2": "0.19mg",
+   "カルシウム": "84mg"
+  }
+ },
+ "nutrition_label": "1食（67g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "さば",
+   "大豆",
+   "ゼラチン"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/11993/",
+ "first_seen_at": "2026-12-31T07:20:16+09:00",
+ "detail_checked_at": "2026-12-31",
+ "category": "カップ麺",
+ "origin_launch_date": "2022-09-12",
+ "renew_date": "2023-08-28",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-31",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-31",
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": 143,
+   "price_label": null
+  }
+ ]
+}

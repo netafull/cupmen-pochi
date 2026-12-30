@@ -1,0 +1,59 @@
+{
+ "chain": "myojo",
+ "product_id": "12194",
+ "name": "明星 札幌らーめん信玄 コク味噌味",
+ "price_excl_tax": 358,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "121g（70g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881454575",
+ "nutrition": {
+  "kcal": 456.0,
+  "protein_g": 12.6,
+  "fat_g": 15.0,
+  "carbs_g": 67.6,
+  "salt_g": 8.9,
+  "other": {
+   "ビタミンB1": "0.44mg",
+   "ビタミンB2": "0.35mg",
+   "カルシウム": "189mg"
+  }
+ },
+ "nutrition_label": "1食（121g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "鶏肉",
+   "大豆",
+   "ごま",
+   "ゼラチン"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/12194/",
+ "first_seen_at": "2026-12-31T07:20:16+09:00",
+ "detail_checked_at": "2026-12-31",
+ "category": "カップ麺",
+ "origin_launch_date": "2022-10-10",
+ "renew_date": "2023-10-09",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-31",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-31",
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": 358,
+   "price_label": null
+  }
+ ]
+}

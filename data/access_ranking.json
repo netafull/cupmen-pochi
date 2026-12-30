@@ -1,10 +1,10 @@
 {
   "version": 1,
   "site": "cupmen",
-  "generated_at": "2026-12-30T07:22:13+09:00",
+  "generated_at": "2026-12-31T07:21:02+09:00",
   "period": {
-    "start": "2026-12-23",
-    "end": "2026-12-29"
+    "start": "2026-12-24",
+    "end": "2026-12-30"
   },
   "items": [
     {
@@ -17,11 +17,11 @@
     },
     {
       "rank": 3,
-      "path": "/items/nissin-14061.html"
+      "path": "/items/myojo-14052.html"
     },
     {
       "rank": 4,
-      "path": "/items/myojo-14052.html"
+      "path": "/items/nissin-14061.html"
     },
     {
       "rank": 5,
@@ -29,34 +29,18 @@
     },
     {
       "rank": 6,
-      "path": "/items/nissin-13996.html"
-    },
-    {
-      "rank": 7,
-      "path": "/items/nissin-13997.html"
-    },
-    {
-      "rank": 8,
-      "path": "/items/nissin-14002.html"
-    },
-    {
-      "rank": 9,
       "path": "/items/nissin-14003.html"
     },
     {
-      "rank": 10,
-      "path": "/items/nissin-14047.html"
-    },
-    {
-      "rank": 11,
+      "rank": 7,
       "path": "/items/sanyo-11575.html"
     },
     {
-      "rank": 12,
+      "rank": 8,
       "path": "/items/sanyo-11580.html"
     },
     {
-      "rank": 13,
+      "rank": 9,
       "path": "/items/sanyo-11638.html"
     }
   ]

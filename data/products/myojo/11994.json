@@ -1,0 +1,59 @@
+{
+ "chain": "myojo",
+ "product_id": "11994",
+ "name": "明星 かけそばでっせ",
+ "price_excl_tax": 143,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "67g（60g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881454407",
+ "nutrition": {
+  "kcal": 302.0,
+  "protein_g": 8.2,
+  "fat_g": 12.1,
+  "carbs_g": 40.0,
+  "salt_g": 4.9,
+  "other": {
+   "ビタミンB1": "0.27mg",
+   "ビタミンB2": "0.21mg",
+   "カルシウム": "88mg"
+  }
+ },
+ "nutrition_label": "1食（67g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "そば",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "鶏肉",
+   "牛肉",
+   "大豆"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/11994/",
+ "first_seen_at": "2026-12-31T07:20:16+09:00",
+ "detail_checked_at": "2026-12-31",
+ "category": "カップ麺",
+ "origin_launch_date": "2022-09-12",
+ "renew_date": "2023-08-28",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-31",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-31",
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": 143,
+   "price_label": null
+  }
+ ]
+}

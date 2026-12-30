@@ -1,0 +1,59 @@
+{
+ "chain": "myojo",
+ "product_id": "13022",
+ "name": "明星 喜多方ラーメン坂内 コク醤油ワンタン麺",
+ "price_excl_tax": 358,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "108g（70g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881412827",
+ "nutrition": {
+  "kcal": 407.0,
+  "protein_g": 10.8,
+  "fat_g": 12.8,
+  "carbs_g": 62.2,
+  "salt_g": 6.9,
+  "other": {
+   "ビタミンB1": "0.75mg",
+   "ビタミンB2": "0.29mg",
+   "カルシウム": "112mg"
+  }
+ },
+ "nutrition_label": "1食（108g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "鶏肉",
+   "大豆",
+   "ごま",
+   "ゼラチン"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/13022/",
+ "first_seen_at": "2026-12-31T07:20:16+09:00",
+ "detail_checked_at": "2026-12-31",
+ "category": "カップ麺",
+ "origin_launch_date": "2025-02-10",
+ "renew_date": null,
+ "limited_kind": "定番",
+ "regular_since": "2026-12-31",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-31",
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": 358,
+   "price_label": null
+  }
+ ]
+}

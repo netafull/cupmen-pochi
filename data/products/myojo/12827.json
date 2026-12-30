@@ -1,0 +1,58 @@
+{
+ "chain": "myojo",
+ "product_id": "12827",
+ "name": "明星 チャルメラ 汁なし宮崎辛麺",
+ "price_excl_tax": 252,
+ "price_label": null,
+ "launch_date": null,
+ "launch_month": null,
+ "net_amount": "109g（90g）",
+ "net_label": "麺量",
+ "sales_area": "全国",
+ "ec_only": false,
+ "jan": "4902881454971",
+ "nutrition": {
+  "kcal": 529.0,
+  "protein_g": 11.3,
+  "fat_g": 25.6,
+  "carbs_g": 63.3,
+  "salt_g": 4.6,
+  "other": {
+   "ビタミンB1": "0.24mg",
+   "ビタミンB2": "0.29mg",
+   "カルシウム": "134mg"
+  }
+ },
+ "nutrition_label": "1食（109g）当たり",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳成分",
+   "えび",
+   "豚肉",
+   "鶏肉",
+   "大豆",
+   "ごま"
+  ]
+ },
+ "discontinued": false,
+ "official_url": "https://www.myojofoods.co.jp/products/items/12827/",
+ "first_seen_at": "2026-12-31T07:20:16+09:00",
+ "detail_checked_at": "2026-12-31",
+ "category": "カップ麺",
+ "origin_launch_date": "2023-08-07",
+ "renew_date": "2024-09-02",
+ "limited_kind": "定番",
+ "regular_since": "2026-12-31",
+ "on_list": true,
+ "absent_runs": 0,
+ "list_checked_at": "2026-12-31",
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": 252,
+   "price_label": null
+  }
+ ]
+}
