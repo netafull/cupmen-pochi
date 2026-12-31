@@ -1,18 +1,18 @@
 {
  "acecook": {
-  "checked_at": "2026-12-31",
+  "checked_at": "2027-01-01",
   "count": 10
  },
  "myojo": {
-  "checked_at": "2026-12-31",
-  "count": 104
+  "checked_at": "2027-01-01",
+  "count": 95
  },
  "nissin": {
-  "checked_at": "2026-12-31",
-  "count": 9
+  "checked_at": "2027-01-01",
+  "count": 7
  },
  "sanyo": {
-  "checked_at": "2026-12-31",
-  "count": 70
+  "checked_at": "2027-01-01",
+  "count": 66
  }
 }

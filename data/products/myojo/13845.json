@@ -48,7 +48,7 @@
  "limited_kind": "定番",
  "regular_since": "2026-12-29",
  "on_list": true,
- "absent_runs": 0,
+ "absent_runs": 1,
  "list_checked_at": "2026-12-31",
  "price_history": [
   {
@@ -56,5 +56,6 @@
    "price_excl_tax": 328,
    "price_label": null
   }
- ]
+ ],
+ "absent_checked_at": "2027-01-01"
 }
