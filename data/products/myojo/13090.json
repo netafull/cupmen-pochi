@@ -45,8 +45,8 @@
  "renew_date": "2025-03-17",
  "limited_kind": "定番",
  "regular_since": "2026-12-30",
- "on_list": true,
- "absent_runs": 1,
+ "on_list": false,
+ "absent_runs": 2,
  "list_checked_at": "2026-12-31",
  "price_history": [
   {
@@ -55,5 +55,6 @@
    "price_label": null
   }
  ],
- "absent_checked_at": "2027-01-01"
+ "absent_checked_at": "2027-01-02",
+ "off_list_on": "2027-01-02"
 }

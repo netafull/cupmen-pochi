@@ -1,10 +1,10 @@
 {
   "version": 1,
   "site": "cupmen",
-  "generated_at": "2027-01-01T07:20:43+09:00",
+  "generated_at": "2027-01-02T07:20:45+09:00",
   "period": {
-    "start": "2026-12-25",
-    "end": "2026-12-31"
+    "start": "2026-12-26",
+    "end": "2027-01-01"
   },
   "items": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "rank": 5,
-      "path": "/items/myojo-14052.html"
+      "path": "/items/myojo-14036.html"
     },
     {
       "rank": 6,
@@ -50,10 +50,6 @@
     {
       "rank": 11,
       "path": "/items/sanyo-11575.html"
-    },
-    {
-      "rank": 12,
-      "path": "/items/sanyo-11580.html"
     }
   ]
 }
